@@ -1,0 +1,2888 @@
+{
+ "H1": {
+  "com": {
+   "verdict": "confirmed",
+   "metric": "share_cut5_bf_minus_tue_pp",
+   "value": 3.0,
+   "note": "BF 61.4% vs Tue Nov 24 58.4% of panel >=5% cheaper; min index day 2026-11-28"
+  },
+  "ca": {
+   "verdict": "mixed",
+   "metric": "share_cut5_bf_minus_tue_pp",
+   "value": 2.6,
+   "note": "BF 55.8% vs Tue Nov 24 53.2% of panel >=5% cheaper; min index day 2026-11-28"
+  },
+  "co.uk": {
+   "verdict": "busted",
+   "metric": "share_cut5_bf_minus_tue_pp",
+   "value": 0.7,
+   "note": "BF 51.6% vs Tue Nov 24 51.0% of panel >=5% cheaper; min index day 2026-11-27"
+  },
+  "de": {
+   "verdict": "busted",
+   "metric": "share_cut5_bf_minus_tue_pp",
+   "value": 0.9,
+   "note": "BF 56.0% vs Tue Nov 24 55.1% of panel >=5% cheaper; min index day 2026-11-27"
+  },
+  "fr": {
+   "verdict": "busted",
+   "metric": "share_cut5_bf_minus_tue_pp",
+   "value": 1.0,
+   "note": "BF 43.3% vs Tue Nov 24 42.4% of panel >=5% cheaper; min index day 2026-11-19"
+  },
+  "es": {
+   "verdict": "mixed",
+   "metric": "share_cut5_bf_minus_tue_pp",
+   "value": 1.1,
+   "note": "BF 48.5% vs Tue Nov 24 47.4% of panel >=5% cheaper; min index day 2026-11-27"
+  },
+  "it": {
+   "verdict": "busted",
+   "metric": "share_cut5_bf_minus_tue_pp",
+   "value": 0.6,
+   "note": "BF 46.0% vs Tue Nov 24 45.4% of panel >=5% cheaper; min index day 2026-11-26"
+  },
+  "ie": {
+   "verdict": "busted",
+   "metric": "share_cut5_bf_minus_tue_pp",
+   "value": 0.5,
+   "note": "BF 31.4% vs Tue Nov 24 30.9% of panel >=5% cheaper; min index day 2026-11-19"
+  },
+  "pl": {
+   "verdict": "busted",
+   "metric": "share_cut5_bf_minus_tue_pp",
+   "value": -0.3,
+   "note": "BF 35.6% vs Tue Nov 24 35.9% of panel >=5% cheaper; min index day 2026-11-19"
+  },
+  "se": {
+   "verdict": "busted",
+   "metric": "share_cut5_bf_minus_tue_pp",
+   "value": -1.1,
+   "note": "BF 39.2% vs Tue Nov 24 40.3% of panel >=5% cheaper; min index day 2026-11-19"
+  },
+  "co.jp": {
+   "verdict": "confirmed",
+   "metric": "share_cut5_bf_minus_tue_pp",
+   "value": 51.5,
+   "note": "BF 55.7% vs Tue Nov 24 4.2% of panel >=5% cheaper; min index day 2026-11-30"
+  },
+  "com.au": {
+   "verdict": "mixed",
+   "metric": "share_cut5_bf_minus_tue_pp",
+   "value": 1.7,
+   "note": "BF 49.4% vs Tue Nov 24 47.7% of panel >=5% cheaper; min index day 2026-11-27"
+  }
+ },
+ "H2": {
+  "com": {
+   "verdict": "busted",
+   "metric": "share_cut5_cm_minus_bf_pp",
+   "value": -0.4,
+   "note": "CM 61.0% vs BF 61.4%"
+  },
+  "ca": {
+   "verdict": "busted",
+   "metric": "share_cut5_cm_minus_bf_pp",
+   "value": -1.5,
+   "note": "CM 54.2% vs BF 55.8%"
+  },
+  "co.uk": {
+   "verdict": "busted",
+   "metric": "share_cut5_cm_minus_bf_pp",
+   "value": -0.5,
+   "note": "CM 51.1% vs BF 51.6%"
+  },
+  "de": {
+   "verdict": "busted",
+   "metric": "share_cut5_cm_minus_bf_pp",
+   "value": -1.8,
+   "note": "CM 54.2% vs BF 56.0%"
+  },
+  "fr": {
+   "verdict": "busted",
+   "metric": "share_cut5_cm_minus_bf_pp",
+   "value": -1.6,
+   "note": "CM 41.8% vs BF 43.3%"
+  },
+  "es": {
+   "verdict": "busted",
+   "metric": "share_cut5_cm_minus_bf_pp",
+   "value": -1.3,
+   "note": "CM 47.2% vs BF 48.5%"
+  },
+  "it": {
+   "verdict": "busted",
+   "metric": "share_cut5_cm_minus_bf_pp",
+   "value": -1.1,
+   "note": "CM 44.9% vs BF 46.0%"
+  },
+  "ie": {
+   "verdict": "busted",
+   "metric": "share_cut5_cm_minus_bf_pp",
+   "value": 0.5,
+   "note": "CM 31.9% vs BF 31.4%"
+  },
+  "pl": {
+   "verdict": "busted",
+   "metric": "share_cut5_cm_minus_bf_pp",
+   "value": 0.2,
+   "note": "CM 35.8% vs BF 35.6%"
+  },
+  "se": {
+   "verdict": "busted",
+   "metric": "share_cut5_cm_minus_bf_pp",
+   "value": -0.8,
+   "note": "CM 38.4% vs BF 39.2%"
+  },
+  "co.jp": {
+   "verdict": "mixed",
+   "metric": "share_cut5_cm_minus_bf_pp",
+   "value": 1.6,
+   "note": "CM 57.2% vs BF 55.7%"
+  },
+  "com.au": {
+   "verdict": "busted",
+   "metric": "share_cut5_cm_minus_bf_pp",
+   "value": -1.4,
+   "note": "CM 47.9% vs BF 49.4%"
+  }
+ },
+ "H5": {
+  "com": {
+   "verdict": "mixed",
+   "metric": "share_up2_last_day",
+   "value": 0.237,
+   "note": "last day 2026-12-02 00:00:00: index 1.000, 17.4% still >=5% cheaper, 23.7% >=2% dearer (Nov 18: 15.4%)"
+  },
+  "ca": {
+   "verdict": "mixed",
+   "metric": "share_up2_last_day",
+   "value": 0.266,
+   "note": "last day 2026-12-02 00:00:00: index 1.000, 18.5% still >=5% cheaper, 26.6% >=2% dearer (Nov 18: 16.1%)"
+  },
+  "co.uk": {
+   "verdict": "mixed",
+   "metric": "share_up2_last_day",
+   "value": 0.322,
+   "note": "last day 2026-12-02 00:00:00: index 1.000, 15.0% still >=5% cheaper, 32.2% >=2% dearer (Nov 18: 22.0%)"
+  },
+  "de": {
+   "verdict": "mixed",
+   "metric": "share_up2_last_day",
+   "value": 0.365,
+   "note": "last day 2026-12-02 00:00:00: index 1.000, 13.6% still >=5% cheaper, 36.5% >=2% dearer (Nov 18: 22.9%)"
+  },
+  "fr": {
+   "verdict": "mixed",
+   "metric": "share_up2_last_day",
+   "value": 0.313,
+   "note": "last day 2026-12-02 00:00:00: index 1.000, 12.8% still >=5% cheaper, 31.3% >=2% dearer (Nov 18: 15.6%)"
+  },
+  "es": {
+   "verdict": "mixed",
+   "metric": "share_up2_last_day",
+   "value": 0.287,
+   "note": "last day 2026-12-02 00:00:00: index 1.000, 14.3% still >=5% cheaper, 28.7% >=2% dearer (Nov 18: 16.7%)"
+  },
+  "it": {
+   "verdict": "mixed",
+   "metric": "share_up2_last_day",
+   "value": 0.308,
+   "note": "last day 2026-12-02 00:00:00: index 1.000, 13.8% still >=5% cheaper, 30.8% >=2% dearer (Nov 18: 16.1%)"
+  },
+  "ie": {
+   "verdict": "mixed",
+   "metric": "share_up2_last_day",
+   "value": 0.311,
+   "note": "last day 2026-12-02 00:00:00: index 1.000, 11.3% still >=5% cheaper, 31.1% >=2% dearer (Nov 18: 14.0%)"
+  },
+  "pl": {
+   "verdict": "mixed",
+   "metric": "share_up2_last_day",
+   "value": 0.303,
+   "note": "last day 2026-12-02 00:00:00: index 1.000, 13.4% still >=5% cheaper, 30.3% >=2% dearer (Nov 18: 20.2%)"
+  },
+  "se": {
+   "verdict": "mixed",
+   "metric": "share_up2_last_day",
+   "value": 0.323,
+   "note": "last day 2026-12-02 00:00:00: index 1.000, 10.8% still >=5% cheaper, 32.3% >=2% dearer (Nov 18: 20.0%)"
+  },
+  "co.jp": {
+   "verdict": "mixed",
+   "metric": "share_up2_last_day",
+   "value": 0.076,
+   "note": "last day 2026-12-02 00:00:00: index 0.910, 57.1% still >=5% cheaper, 7.6% >=2% dearer (Nov 18: 3.8%)"
+  },
+  "com.au": {
+   "verdict": "mixed",
+   "metric": "share_up2_last_day",
+   "value": 0.267,
+   "note": "last day 2026-12-02 00:00:00: index 1.000, 19.7% still >=5% cheaper, 26.7% >=2% dearer (Nov 18: 12.7%)"
+  }
+ },
+ "H6": {
+  "com": {
+   "verdict": "busted",
+   "metric": "share_cut30",
+   "value": 0.065,
+   "note": "median real cut among cut products 15.6%; 6.5% cut >=30%, 0.8% >=50%"
+  },
+  "ca": {
+   "verdict": "busted",
+   "metric": "share_cut30",
+   "value": 0.06,
+   "note": "median real cut among cut products 15.4%; 6.0% cut >=30%, 0.9% >=50%"
+  },
+  "co.uk": {
+   "verdict": "busted",
+   "metric": "share_cut30",
+   "value": 0.049,
+   "note": "median real cut among cut products 15.0%; 4.9% cut >=30%, 0.9% >=50%"
+  },
+  "de": {
+   "verdict": "busted",
+   "metric": "share_cut30",
+   "value": 0.042,
+   "note": "median real cut among cut products 15.0%; 4.2% cut >=30%, 0.6% >=50%"
+  },
+  "fr": {
+   "verdict": "busted",
+   "metric": "share_cut30",
+   "value": 0.037,
+   "note": "median real cut among cut products 13.4%; 3.7% cut >=30%, 1.0% >=50%"
+  },
+  "es": {
+   "verdict": "busted",
+   "metric": "share_cut30",
+   "value": 0.042,
+   "note": "median real cut among cut products 13.9%; 4.2% cut >=30%, 1.0% >=50%"
+  },
+  "it": {
+   "verdict": "busted",
+   "metric": "share_cut30",
+   "value": 0.043,
+   "note": "median real cut among cut products 13.1%; 4.3% cut >=30%, 1.2% >=50%"
+  },
+  "ie": {
+   "verdict": "busted",
+   "metric": "share_cut30",
+   "value": 0.04,
+   "note": "median real cut among cut products 15.0%; 4.0% cut >=30%, 0.9% >=50%"
+  },
+  "pl": {
+   "verdict": "busted",
+   "metric": "share_cut30",
+   "value": 0.052,
+   "note": "median real cut among cut products 15.0%; 5.2% cut >=30%, 1.1% >=50%"
+  },
+  "se": {
+   "verdict": "busted",
+   "metric": "share_cut30",
+   "value": 0.043,
+   "note": "median real cut among cut products 14.5%; 4.3% cut >=30%, 0.3% >=50%"
+  },
+  "co.jp": {
+   "verdict": "busted",
+   "metric": "share_cut30",
+   "value": 0.082,
+   "note": "median real cut among cut products 15.9%; 8.2% cut >=30%, 2.4% >=50%"
+  },
+  "com.au": {
+   "verdict": "busted",
+   "metric": "share_cut30",
+   "value": 0.065,
+   "note": "median real cut among cut products 15.4%; 6.5% cut >=30%, 1.5% >=50%"
+  }
+ },
+ "H7": {
+  "com": {
+   "verdict": "busted",
+   "metric": "fake_strike_share",
+   "value": 0.413,
+   "note": "41.3% of strike prices above ANY price seen Nov 5-18; 60.0% above the median; 19.8% of 'deals' not below pre-event low; strike on 72.1% of panel"
+  },
+  "ca": {
+   "verdict": "busted",
+   "metric": "fake_strike_share",
+   "value": 0.281,
+   "note": "28.1% of strike prices above ANY price seen Nov 5-18; 49.4% above the median; 20.3% of 'deals' not below pre-event low; strike on 63.1% of panel"
+  },
+  "co.uk": {
+   "verdict": "busted",
+   "metric": "fake_strike_share",
+   "value": 0.481,
+   "note": "48.1% of strike prices above ANY price seen Nov 5-18; 70.1% above the median; 38.7% of 'deals' not below pre-event low; strike on 69.4% of panel"
+  },
+  "de": {
+   "verdict": "busted",
+   "metric": "fake_strike_share",
+   "value": 0.481,
+   "note": "48.1% of strike prices above ANY price seen Nov 5-18; 71.7% above the median; 39.7% of 'deals' not below pre-event low; strike on 76.1% of panel"
+  },
+  "fr": {
+   "verdict": "busted",
+   "metric": "fake_strike_share",
+   "value": 0.327,
+   "note": "32.7% of strike prices above ANY price seen Nov 5-18; 49.6% above the median; 38.7% of 'deals' not below pre-event low; strike on 57.5% of panel"
+  },
+  "es": {
+   "verdict": "busted",
+   "metric": "fake_strike_share",
+   "value": 0.367,
+   "note": "36.7% of strike prices above ANY price seen Nov 5-18; 52.8% above the median; 36.4% of 'deals' not below pre-event low; strike on 63.9% of panel"
+  },
+  "it": {
+   "verdict": "busted",
+   "metric": "fake_strike_share",
+   "value": 0.408,
+   "note": "40.8% of strike prices above ANY price seen Nov 5-18; 54.5% above the median; 41.7% of 'deals' not below pre-event low; strike on 62.7% of panel"
+  },
+  "ie": {
+   "verdict": "busted",
+   "metric": "fake_strike_share",
+   "value": 0.341,
+   "note": "34.1% of strike prices above ANY price seen Nov 5-18; 49.3% above the median; 52.0% of 'deals' not below pre-event low; strike on 42.2% of panel"
+  },
+  "pl": {
+   "verdict": "confirmed",
+   "metric": "fake_strike_share",
+   "value": 0.002,
+   "note": "0.2% of strike prices above ANY price seen Nov 5-18; 4.8% above the median; 20.0% of 'deals' not below pre-event low; strike on 27.7% of panel"
+  },
+  "se": {
+   "verdict": "mixed",
+   "metric": "fake_strike_share",
+   "value": 0.111,
+   "note": "11.1% of strike prices above ANY price seen Nov 5-18; 28.2% above the median; 27.1% of 'deals' not below pre-event low; strike on 41.9% of panel"
+  },
+  "co.jp": {
+   "verdict": "busted",
+   "metric": "fake_strike_share",
+   "value": 0.41,
+   "note": "41.0% of strike prices above ANY price seen Nov 5-18; 52.8% above the median; 20.4% of 'deals' not below pre-event low; strike on 77.4% of panel"
+  },
+  "com.au": {
+   "verdict": "n/a",
+   "metric": "fake_strike_share",
+   "value": null,
+   "note": "no strike-price data"
+  }
+ },
+ "H8": {
+  "com": {
+   "verdict": "busted",
+   "metric": "disp_minus_real_pp",
+   "value": 7.5,
+   "note": "median displayed 22.5% vs real 15.0% (vs best pre-event price 8.3%)"
+  },
+  "ca": {
+   "verdict": "busted",
+   "metric": "disp_minus_real_pp",
+   "value": 5.3,
+   "note": "median displayed 20.0% vs real 14.7% (vs best pre-event price 7.8%)"
+  },
+  "co.uk": {
+   "verdict": "busted",
+   "metric": "disp_minus_real_pp",
+   "value": 12.4,
+   "note": "median displayed 24.0% vs real 11.6% (vs best pre-event price 5.0%)"
+  },
+  "de": {
+   "verdict": "busted",
+   "metric": "disp_minus_real_pp",
+   "value": 11.6,
+   "note": "median displayed 23.2% vs real 11.6% (vs best pre-event price 5.0%)"
+  },
+  "fr": {
+   "verdict": "busted",
+   "metric": "disp_minus_real_pp",
+   "value": 5.3,
+   "note": "median displayed 15.0% vs real 9.7% (vs best pre-event price 5.0%)"
+  },
+  "es": {
+   "verdict": "busted",
+   "metric": "disp_minus_real_pp",
+   "value": 5.6,
+   "note": "median displayed 15.4% vs real 9.8% (vs best pre-event price 5.0%)"
+  },
+  "it": {
+   "verdict": "busted",
+   "metric": "disp_minus_real_pp",
+   "value": 7.2,
+   "note": "median displayed 16.1% vs real 8.8% (vs best pre-event price 5.0%)"
+  },
+  "ie": {
+   "verdict": "busted",
+   "metric": "disp_minus_real_pp",
+   "value": 6.6,
+   "note": "median displayed 16.4% vs real 9.7% (vs best pre-event price 0.2%)"
+  },
+  "pl": {
+   "verdict": "confirmed",
+   "metric": "disp_minus_real_pp",
+   "value": -10.0,
+   "note": "median displayed 5.0% vs real 15.0% (vs best pre-event price 5.0%)"
+  },
+  "se": {
+   "verdict": "confirmed",
+   "metric": "disp_minus_real_pp",
+   "value": -1.3,
+   "note": "median displayed 11.3% vs real 12.6% (vs best pre-event price 5.0%)"
+  },
+  "co.jp": {
+   "verdict": "busted",
+   "metric": "disp_minus_real_pp",
+   "value": 12.5,
+   "note": "median displayed 23.5% vs real 11.0% (vs best pre-event price 10.0%)"
+  },
+  "com.au": {
+   "verdict": "n/a",
+   "metric": "disp_minus_real_pp",
+   "value": null,
+   "note": "no strike-price data"
+  }
+ },
+ "H9": {
+  "com": {
+   "verdict": "confirmed",
+   "metric": "share_up2",
+   "value": 0.092,
+   "note": "9.2% of panel >=2% above own Nov 5-18 median on Nov 27"
+  },
+  "ca": {
+   "verdict": "confirmed",
+   "metric": "share_up2",
+   "value": 0.115,
+   "note": "11.5% of panel >=2% above own Nov 5-18 median on Nov 27"
+  },
+  "co.uk": {
+   "verdict": "confirmed",
+   "metric": "share_up2",
+   "value": 0.142,
+   "note": "14.2% of panel >=2% above own Nov 5-18 median on Nov 27"
+  },
+  "de": {
+   "verdict": "confirmed",
+   "metric": "share_up2",
+   "value": 0.128,
+   "note": "12.8% of panel >=2% above own Nov 5-18 median on Nov 27"
+  },
+  "fr": {
+   "verdict": "confirmed",
+   "metric": "share_up2",
+   "value": 0.13,
+   "note": "13.0% of panel >=2% above own Nov 5-18 median on Nov 27"
+  },
+  "es": {
+   "verdict": "confirmed",
+   "metric": "share_up2",
+   "value": 0.121,
+   "note": "12.1% of panel >=2% above own Nov 5-18 median on Nov 27"
+  },
+  "it": {
+   "verdict": "confirmed",
+   "metric": "share_up2",
+   "value": 0.153,
+   "note": "15.3% of panel >=2% above own Nov 5-18 median on Nov 27"
+  },
+  "ie": {
+   "verdict": "confirmed",
+   "metric": "share_up2",
+   "value": 0.192,
+   "note": "19.2% of panel >=2% above own Nov 5-18 median on Nov 27"
+  },
+  "pl": {
+   "verdict": "confirmed",
+   "metric": "share_up2",
+   "value": 0.21,
+   "note": "21.0% of panel >=2% above own Nov 5-18 median on Nov 27"
+  },
+  "se": {
+   "verdict": "confirmed",
+   "metric": "share_up2",
+   "value": 0.216,
+   "note": "21.6% of panel >=2% above own Nov 5-18 median on Nov 27"
+  },
+  "co.jp": {
+   "verdict": "confirmed",
+   "metric": "share_up2",
+   "value": 0.06,
+   "note": "6.0% of panel >=2% above own Nov 5-18 median on Nov 27"
+  },
+  "com.au": {
+   "verdict": "confirmed",
+   "metric": "share_up2",
+   "value": 0.138,
+   "note": "13.8% of panel >=2% above own Nov 5-18 median on Nov 27"
+  }
+ },
+ "H10": {
+  "com": {
+   "verdict": "mixed",
+   "metric": "net_share_up_pp",
+   "value": 12.4,
+   "note": "21.6% of products >=2% dearer in Nov 14-18 than Nov 5-9 (9.2% cheaper); median ratio 1.000; among products with a BF strike price 21.3%"
+  },
+  "ca": {
+   "verdict": "mixed",
+   "metric": "net_share_up_pp",
+   "value": 12.3,
+   "note": "23.3% of products >=2% dearer in Nov 14-18 than Nov 5-9 (10.9% cheaper); median ratio 1.000; among products with a BF strike price 24.2%"
+  },
+  "co.uk": {
+   "verdict": "busted",
+   "metric": "net_share_up_pp",
+   "value": 4.4,
+   "note": "26.3% of products >=2% dearer in Nov 14-18 than Nov 5-9 (21.9% cheaper); median ratio 1.000; among products with a BF strike price 27.9%"
+  },
+  "de": {
+   "verdict": "busted",
+   "metric": "net_share_up_pp",
+   "value": 7.3,
+   "note": "31.1% of products >=2% dearer in Nov 14-18 than Nov 5-9 (23.8% cheaper); median ratio 1.000; among products with a BF strike price 32.5%"
+  },
+  "fr": {
+   "verdict": "busted",
+   "metric": "net_share_up_pp",
+   "value": 5.1,
+   "note": "23.3% of products >=2% dearer in Nov 14-18 than Nov 5-9 (18.1% cheaper); median ratio 1.000; among products with a BF strike price 24.1%"
+  },
+  "es": {
+   "verdict": "busted",
+   "metric": "net_share_up_pp",
+   "value": 4.9,
+   "note": "25.0% of products >=2% dearer in Nov 14-18 than Nov 5-9 (20.2% cheaper); median ratio 1.000; among products with a BF strike price 25.1%"
+  },
+  "it": {
+   "verdict": "busted",
+   "metric": "net_share_up_pp",
+   "value": 2.5,
+   "note": "24.2% of products >=2% dearer in Nov 14-18 than Nov 5-9 (21.7% cheaper); median ratio 1.000; among products with a BF strike price 22.9%"
+  },
+  "ie": {
+   "verdict": "busted",
+   "metric": "net_share_up_pp",
+   "value": 0.5,
+   "note": "20.0% of products >=2% dearer in Nov 14-18 than Nov 5-9 (19.5% cheaper); median ratio 1.000; among products with a BF strike price 16.3%"
+  },
+  "pl": {
+   "verdict": "mixed",
+   "metric": "net_share_up_pp",
+   "value": 14.1,
+   "note": "29.1% of products >=2% dearer in Nov 14-18 than Nov 5-9 (15.1% cheaper); median ratio 1.000; among products with a BF strike price 35.2%"
+  },
+  "se": {
+   "verdict": "mixed",
+   "metric": "net_share_up_pp",
+   "value": 16.0,
+   "note": "29.8% of products >=2% dearer in Nov 14-18 than Nov 5-9 (13.8% cheaper); median ratio 1.000; among products with a BF strike price 28.8%"
+  },
+  "co.jp": {
+   "verdict": "confirmed",
+   "metric": "net_share_up_pp",
+   "value": 43.7,
+   "note": "49.0% of products >=2% dearer in Nov 14-18 than Nov 5-9 (5.3% cheaper); median ratio 1.008; among products with a BF strike price 57.9%"
+  },
+  "com.au": {
+   "verdict": "mixed",
+   "metric": "net_share_up_pp",
+   "value": 14.6,
+   "note": "24.9% of products >=2% dearer in Nov 14-18 than Nov 5-9 (10.3% cheaper); median ratio 1.000; among products with a BF strike price nan%"
+  }
+ },
+ "H3": {
+  "com": {
+   "verdict": "busted",
+   "metric": "share_midnight_drop",
+   "value": 0.0,
+   "note": "0.0% of 94 tracked products cheaper at 00-02h local than the previous evening; 9.4% changed price at some point during BF day (control day Nov 10: 17.9%)"
+  },
+  "ca": {
+   "verdict": "busted",
+   "metric": "share_midnight_drop",
+   "value": 0.0,
+   "note": "0.0% of 88 tracked products cheaper at 00-02h local than the previous evening; 12.5% changed price at some point during BF day (control day Nov 10: 10.4%)"
+  },
+  "co.uk": {
+   "verdict": "n/a",
+   "metric": "share_midnight_drop",
+   "value": null,
+   "note": "nan% of 0 tracked products cheaper at 00-02h local than the previous evening; 15.2% changed price at some point during BF day (control day Nov 10: 15.5%)"
+  },
+  "de": {
+   "verdict": "mixed",
+   "metric": "share_midnight_drop",
+   "value": 0.0,
+   "note": "0.0% of 92 tracked products cheaper at 00-02h local than the previous evening; 16.0% changed price at some point during BF day (control day Nov 10: 12.6%)"
+  },
+  "fr": {
+   "verdict": "busted",
+   "metric": "share_midnight_drop",
+   "value": 0.012,
+   "note": "1.2% of 82 tracked products cheaper at 00-02h local than the previous evening; 4.7% changed price at some point during BF day (control day Nov 10: 10.4%)"
+  },
+  "es": {
+   "verdict": "busted",
+   "metric": "share_midnight_drop",
+   "value": 0.0,
+   "note": "0.0% of 91 tracked products cheaper at 00-02h local than the previous evening; 11.8% changed price at some point during BF day (control day Nov 10: 9.7%)"
+  },
+  "it": {
+   "verdict": "busted",
+   "metric": "share_midnight_drop",
+   "value": 0.011,
+   "note": "1.1% of 90 tracked products cheaper at 00-02h local than the previous evening; 8.8% changed price at some point during BF day (control day Nov 10: 12.5%)"
+  },
+  "ie": {
+   "verdict": "n/a",
+   "metric": "share_midnight_drop",
+   "value": null,
+   "note": "nan% of 0 tracked products cheaper at 00-02h local than the previous evening; 4.5% changed price at some point during BF day (control day Nov 10: 4.7%)"
+  },
+  "pl": {
+   "verdict": "busted",
+   "metric": "share_midnight_drop",
+   "value": 0.0,
+   "note": "0.0% of 95 tracked products cheaper at 00-02h local than the previous evening; 10.5% changed price at some point during BF day (control day Nov 10: 7.1%)"
+  },
+  "se": {
+   "verdict": "busted",
+   "metric": "share_midnight_drop",
+   "value": 0.0,
+   "note": "0.0% of 94 tracked products cheaper at 00-02h local than the previous evening; 8.5% changed price at some point during BF day (control day Nov 10: 2.1%)"
+  },
+  "co.jp": {
+   "verdict": "confirmed",
+   "metric": "share_midnight_drop",
+   "value": 0.663,
+   "note": "66.3% of 92 tracked products cheaper at 00-02h local than the previous evening; 14.6% changed price at some point during BF day (control day Nov 10: 4.1%)"
+  },
+  "com.au": {
+   "verdict": "busted",
+   "metric": "share_midnight_drop",
+   "value": 0.0,
+   "note": "0.0% of 90 tracked products cheaper at 00-02h local than the previous evening; 6.5% changed price at some point during BF day (control day Nov 10: 6.3%)"
+  }
+ },
+ "H4": {
+  "com": {
+   "verdict": "mixed",
+   "metric": "share_deals_le1day",
+   "value": 0.11,
+   "note": "of 1047 deals listed on BF: 11.0% planned <=24h, 77.3% >7 days, median planned 12.0 days; 10.1% already live before Nov 19; lightning deals 10.9%"
+  },
+  "ca": {
+   "verdict": "busted",
+   "metric": "share_deals_le1day",
+   "value": 0.027,
+   "note": "of 987 deals listed on BF: 2.7% planned <=24h, 89.0% >7 days, median planned 12.0 days; 15.7% already live before Nov 19; lightning deals 2.6%"
+  },
+  "co.uk": {
+   "verdict": "busted",
+   "metric": "share_deals_le1day",
+   "value": 0.005,
+   "note": "of 804 deals listed on BF: 0.5% planned <=24h, 94.9% >7 days, median planned 14.6 days; 56.0% already live before Nov 19; lightning deals 0.5%"
+  },
+  "de": {
+   "verdict": "busted",
+   "metric": "share_deals_le1day",
+   "value": 0.009,
+   "note": "of 855 deals listed on BF: 0.9% planned <=24h, 96.0% >7 days, median planned 14.6 days; 93.6% already live before Nov 19; lightning deals 0.9%"
+  },
+  "fr": {
+   "verdict": "busted",
+   "metric": "share_deals_le1day",
+   "value": 0.001,
+   "note": "of 1242 deals listed on BF: 0.1% planned <=24h, 98.4% >7 days, median planned 12.0 days; 95.9% already live before Nov 19; lightning deals 0.1%"
+  },
+  "es": {
+   "verdict": "busted",
+   "metric": "share_deals_le1day",
+   "value": 0.003,
+   "note": "of 1155 deals listed on BF: 0.3% planned <=24h, 97.8% >7 days, median planned 14.0 days; 95.1% already live before Nov 19; lightning deals 0.3%"
+  },
+  "it": {
+   "verdict": "busted",
+   "metric": "share_deals_le1day",
+   "value": 0.014,
+   "note": "of 1162 deals listed on BF: 1.4% planned <=24h, 96.4% >7 days, median planned 14.4 days; 94.3% already live before Nov 19; lightning deals 1.3%"
+  },
+  "ie": {
+   "verdict": "busted",
+   "metric": "share_deals_le1day",
+   "value": 0.0,
+   "note": "of 1269 deals listed on BF: 0.0% planned <=24h, 98.7% >7 days, median planned 12.0 days; 35.8% already live before Nov 19; lightning deals 0.0%"
+  },
+  "pl": {
+   "verdict": "busted",
+   "metric": "share_deals_le1day",
+   "value": 0.001,
+   "note": "of 1428 deals listed on BF: 0.1% planned <=24h, 99.1% >7 days, median planned 12.0 days; 94.3% already live before Nov 19; lightning deals 0.1%"
+  },
+  "se": {
+   "verdict": "busted",
+   "metric": "share_deals_le1day",
+   "value": 0.001,
+   "note": "of 1462 deals listed on BF: 0.1% planned <=24h, 99.2% >7 days, median planned 12.0 days; 96.2% already live before Nov 19; lightning deals 0.1%"
+  },
+  "co.jp": {
+   "verdict": "busted",
+   "metric": "share_deals_le1day",
+   "value": 0.006,
+   "note": "of 893 deals listed on BF: 0.6% planned <=24h, 99.3% >7 days, median planned 11.0 days; 0.0% already live before Nov 19; lightning deals 0.6%"
+  },
+  "com.au": {
+   "verdict": "busted",
+   "metric": "share_deals_le1day",
+   "value": 0.003,
+   "note": "of 629 deals listed on BF: 0.3% planned <=24h, 99.0% >7 days, median planned 14.0 days; 97.5% already live before Nov 19; lightning deals 0.3%"
+  }
+ },
+ "H24": {
+  "com": {
+   "verdict": "mixed",
+   "metric": "share_lightning_bf",
+   "value": 0.109,
+   "note": "10.9% of deals on BF are lightning deals"
+  },
+  "ca": {
+   "verdict": "busted",
+   "metric": "share_lightning_bf",
+   "value": 0.026,
+   "note": "2.6% of deals on BF are lightning deals"
+  },
+  "co.uk": {
+   "verdict": "busted",
+   "metric": "share_lightning_bf",
+   "value": 0.005,
+   "note": "0.5% of deals on BF are lightning deals"
+  },
+  "de": {
+   "verdict": "busted",
+   "metric": "share_lightning_bf",
+   "value": 0.009,
+   "note": "0.9% of deals on BF are lightning deals"
+  },
+  "fr": {
+   "verdict": "busted",
+   "metric": "share_lightning_bf",
+   "value": 0.001,
+   "note": "0.1% of deals on BF are lightning deals"
+  },
+  "es": {
+   "verdict": "busted",
+   "metric": "share_lightning_bf",
+   "value": 0.003,
+   "note": "0.3% of deals on BF are lightning deals"
+  },
+  "it": {
+   "verdict": "busted",
+   "metric": "share_lightning_bf",
+   "value": 0.013,
+   "note": "1.3% of deals on BF are lightning deals"
+  },
+  "ie": {
+   "verdict": "busted",
+   "metric": "share_lightning_bf",
+   "value": 0.0,
+   "note": "0.0% of deals on BF are lightning deals"
+  },
+  "pl": {
+   "verdict": "busted",
+   "metric": "share_lightning_bf",
+   "value": 0.001,
+   "note": "0.1% of deals on BF are lightning deals"
+  },
+  "se": {
+   "verdict": "busted",
+   "metric": "share_lightning_bf",
+   "value": 0.001,
+   "note": "0.1% of deals on BF are lightning deals"
+  },
+  "co.jp": {
+   "verdict": "busted",
+   "metric": "share_lightning_bf",
+   "value": 0.006,
+   "note": "0.6% of deals on BF are lightning deals"
+  },
+  "com.au": {
+   "verdict": "busted",
+   "metric": "share_lightning_bf",
+   "value": 0.003,
+   "note": "0.3% of deals on BF are lightning deals"
+  }
+ },
+ "H11": {
+  "com": {
+   "verdict": "n/a",
+   "metric": "cut5_bf",
+   "value": 0.614,
+   "note": "share on sale BF 61.4% (DE 56.0%, UK 51.6%); median real cut 15.6%; rank 1.0/12"
+  },
+  "ca": {
+   "verdict": "n/a",
+   "metric": "cut5_bf",
+   "value": 0.558,
+   "note": "share on sale BF 55.8% (DE 56.0%, UK 51.6%); median real cut 15.4%; rank 3.0/12"
+  },
+  "co.uk": {
+   "verdict": "n/a",
+   "metric": "cut5_bf",
+   "value": 0.516,
+   "note": "share on sale BF 51.6% (DE 56.0%, UK 51.6%); median real cut 15.0%; rank 5.0/12"
+  },
+  "de": {
+   "verdict": "n/a",
+   "metric": "cut5_bf",
+   "value": 0.56,
+   "note": "share on sale BF 56.0% (DE 56.0%, UK 51.6%); median real cut 15.0%; rank 2.0/12"
+  },
+  "fr": {
+   "verdict": "confirmed",
+   "metric": "cut5_bf",
+   "value": 0.433,
+   "note": "share on sale BF 43.3% (DE 56.0%, UK 51.6%); median real cut 13.4%; rank 9.0/12"
+  },
+  "es": {
+   "verdict": "confirmed",
+   "metric": "cut5_bf",
+   "value": 0.485,
+   "note": "share on sale BF 48.5% (DE 56.0%, UK 51.6%); median real cut 13.9%; rank 7.0/12"
+  },
+  "it": {
+   "verdict": "confirmed",
+   "metric": "cut5_bf",
+   "value": 0.46,
+   "note": "share on sale BF 46.0% (DE 56.0%, UK 51.6%); median real cut 13.1%; rank 8.0/12"
+  },
+  "ie": {
+   "verdict": "n/a",
+   "metric": "cut5_bf",
+   "value": 0.314,
+   "note": "share on sale BF 31.4% (DE 56.0%, UK 51.6%); median real cut 15.0%; rank 12.0/12"
+  },
+  "pl": {
+   "verdict": "n/a",
+   "metric": "cut5_bf",
+   "value": 0.356,
+   "note": "share on sale BF 35.6% (DE 56.0%, UK 51.6%); median real cut 15.0%; rank 11.0/12"
+  },
+  "se": {
+   "verdict": "n/a",
+   "metric": "cut5_bf",
+   "value": 0.392,
+   "note": "share on sale BF 39.2% (DE 56.0%, UK 51.6%); median real cut 14.5%; rank 10.0/12"
+  },
+  "co.jp": {
+   "verdict": "n/a",
+   "metric": "cut5_bf",
+   "value": 0.557,
+   "note": "share on sale BF 55.7% (DE 56.0%, UK 51.6%); median real cut 15.9%; rank 4.0/12"
+  },
+  "com.au": {
+   "verdict": "n/a",
+   "metric": "cut5_bf",
+   "value": 0.494,
+   "note": "share on sale BF 49.4% (DE 56.0%, UK 51.6%); median real cut 15.4%; rank 6.0/12"
+  }
+ },
+ "H12": {
+  "com": {
+   "verdict": "n/a",
+   "metric": "cut5_bf_vs_us_pp",
+   "value": 0.0,
+   "note": "61.4% on sale vs US 61.4%; median cut 15.6% vs US 15.6%"
+  },
+  "ca": {
+   "verdict": "confirmed",
+   "metric": "cut5_bf_vs_us_pp",
+   "value": -5.6,
+   "note": "55.8% on sale vs US 61.4%; median cut 15.4% vs US 15.6%"
+  },
+  "co.uk": {
+   "verdict": "confirmed",
+   "metric": "cut5_bf_vs_us_pp",
+   "value": -9.8,
+   "note": "51.6% on sale vs US 61.4%; median cut 15.0% vs US 15.6%"
+  },
+  "de": {
+   "verdict": "confirmed",
+   "metric": "cut5_bf_vs_us_pp",
+   "value": -5.4,
+   "note": "56.0% on sale vs US 61.4%; median cut 15.0% vs US 15.6%"
+  },
+  "fr": {
+   "verdict": "confirmed",
+   "metric": "cut5_bf_vs_us_pp",
+   "value": -18.1,
+   "note": "43.3% on sale vs US 61.4%; median cut 13.4% vs US 15.6%"
+  },
+  "es": {
+   "verdict": "confirmed",
+   "metric": "cut5_bf_vs_us_pp",
+   "value": -12.9,
+   "note": "48.5% on sale vs US 61.4%; median cut 13.9% vs US 15.6%"
+  },
+  "it": {
+   "verdict": "confirmed",
+   "metric": "cut5_bf_vs_us_pp",
+   "value": -15.4,
+   "note": "46.0% on sale vs US 61.4%; median cut 13.1% vs US 15.6%"
+  },
+  "ie": {
+   "verdict": "confirmed",
+   "metric": "cut5_bf_vs_us_pp",
+   "value": -30.0,
+   "note": "31.4% on sale vs US 61.4%; median cut 15.0% vs US 15.6%"
+  },
+  "pl": {
+   "verdict": "confirmed",
+   "metric": "cut5_bf_vs_us_pp",
+   "value": -25.8,
+   "note": "35.6% on sale vs US 61.4%; median cut 15.0% vs US 15.6%"
+  },
+  "se": {
+   "verdict": "confirmed",
+   "metric": "cut5_bf_vs_us_pp",
+   "value": -22.2,
+   "note": "39.2% on sale vs US 61.4%; median cut 14.5% vs US 15.6%"
+  },
+  "co.jp": {
+   "verdict": "confirmed",
+   "metric": "cut5_bf_vs_us_pp",
+   "value": -5.7,
+   "note": "55.7% on sale vs US 61.4%; median cut 15.9% vs US 15.6%"
+  },
+  "com.au": {
+   "verdict": "confirmed",
+   "metric": "cut5_bf_vs_us_pp",
+   "value": -12.0,
+   "note": "49.4% on sale vs US 61.4%; median cut 15.4% vs US 15.6%"
+  }
+ },
+ "H13": {
+  "com": {
+   "verdict": "n/a",
+   "metric": "cut5_bf",
+   "value": 0.614,
+   "note": ""
+  },
+  "ca": {
+   "verdict": "n/a",
+   "metric": "cut5_bf",
+   "value": 0.558,
+   "note": ""
+  },
+  "co.uk": {
+   "verdict": "n/a",
+   "metric": "cut5_bf",
+   "value": 0.516,
+   "note": ""
+  },
+  "de": {
+   "verdict": "n/a",
+   "metric": "cut5_bf",
+   "value": 0.56,
+   "note": ""
+  },
+  "fr": {
+   "verdict": "n/a",
+   "metric": "cut5_bf",
+   "value": 0.433,
+   "note": ""
+  },
+  "es": {
+   "verdict": "n/a",
+   "metric": "cut5_bf",
+   "value": 0.485,
+   "note": ""
+  },
+  "it": {
+   "verdict": "n/a",
+   "metric": "cut5_bf",
+   "value": 0.46,
+   "note": ""
+  },
+  "ie": {
+   "verdict": "n/a",
+   "metric": "cut5_bf",
+   "value": 0.314,
+   "note": ""
+  },
+  "pl": {
+   "verdict": "n/a",
+   "metric": "cut5_bf",
+   "value": 0.356,
+   "note": ""
+  },
+  "se": {
+   "verdict": "n/a",
+   "metric": "cut5_bf",
+   "value": 0.392,
+   "note": ""
+  },
+  "co.jp": {
+   "verdict": "mixed",
+   "metric": "cut5_bf",
+   "value": 0.557,
+   "note": "Japan ran its event Nov 27-Dec 1 only: vs the two weeks before (Nov 13-26) 56% of the panel was on sale on BF, the highest share of all stores, median cut 16%; but those BF prices equal the early-November prices: on Nov 13 Amazon.co.jp had switched off running discounts on 47% of the panel and switched them back on at midnight Nov 27"
+  },
+  "com.au": {
+   "verdict": "n/a",
+   "metric": "cut5_bf",
+   "value": 0.494,
+   "note": ""
+  }
+ },
+ "H14": {
+  "com": {
+   "verdict": "n/a",
+   "metric": "fake_bf",
+   "value": 0.413,
+   "note": ""
+  },
+  "ca": {
+   "verdict": "n/a",
+   "metric": "fake_bf",
+   "value": 0.281,
+   "note": ""
+  },
+  "co.uk": {
+   "verdict": "n/a",
+   "metric": "fake_bf",
+   "value": 0.481,
+   "note": ""
+  },
+  "de": {
+   "verdict": "n/a",
+   "metric": "fake_bf",
+   "value": 0.481,
+   "note": ""
+  },
+  "fr": {
+   "verdict": "n/a",
+   "metric": "fake_bf",
+   "value": 0.327,
+   "note": ""
+  },
+  "es": {
+   "verdict": "n/a",
+   "metric": "fake_bf",
+   "value": 0.367,
+   "note": ""
+  },
+  "it": {
+   "verdict": "n/a",
+   "metric": "fake_bf",
+   "value": 0.408,
+   "note": ""
+  },
+  "ie": {
+   "verdict": "busted",
+   "metric": "fake_bf",
+   "value": 0.341,
+   "note": "IE 34.1% of strike prices above any pre-event price: rank 7/11; worst are UK/DE 48.1%/48.1% (Japan 41.0% vs pre-Nov-13 prices). But IE has the lowest share of products on sale (31.4%) and 52% of its 'deals' were not below the product's own pre-event low"
+  },
+  "pl": {
+   "verdict": "n/a",
+   "metric": "fake_bf",
+   "value": 0.002,
+   "note": ""
+  },
+  "se": {
+   "verdict": "n/a",
+   "metric": "fake_bf",
+   "value": 0.111,
+   "note": ""
+  },
+  "co.jp": {
+   "verdict": "n/a",
+   "metric": "fake_bf",
+   "value": 0.41,
+   "note": ""
+  },
+  "com.au": {
+   "verdict": "n/a",
+   "metric": "fake_bf",
+   "value": null,
+   "note": ""
+  }
+ },
+ "H15": {
+  "com": {
+   "verdict": "confirmed",
+   "metric": "median_premium_over_cheapest_pre",
+   "value": 1.317,
+   "note": "ex-VAT: pre-event median 1.32x the cheapest country (6% of products cheapest here); vs US 1.00x; on BF 1.42x (vs US 1.00x); tax-inclusive as displayed 1.11x -> 1.16x; n=18 shared products"
+  },
+  "ca": {
+   "verdict": "confirmed",
+   "metric": "median_premium_over_cheapest_pre",
+   "value": 1.304,
+   "note": "ex-VAT: pre-event median 1.30x the cheapest country (7% of products cheapest here); vs US 1.18x; on BF 1.30x (vs US 1.17x); tax-inclusive as displayed 1.04x -> 1.06x; n=15 shared products"
+  },
+  "co.uk": {
+   "verdict": "mixed",
+   "metric": "median_premium_over_cheapest_pre",
+   "value": 1.113,
+   "note": "ex-VAT: pre-event median 1.11x the cheapest country (19% of products cheapest here); vs US 0.92x; on BF 1.12x (vs US 0.93x); tax-inclusive as displayed 1.24x -> 1.19x; n=16 shared products"
+  },
+  "de": {
+   "verdict": "mixed",
+   "metric": "median_premium_over_cheapest_pre",
+   "value": 1.131,
+   "note": "ex-VAT: pre-event median 1.13x the cheapest country (9% of products cheapest here); vs US 0.89x; on BF 1.26x (vs US 0.83x); tax-inclusive as displayed 1.19x -> 1.18x; n=23 shared products"
+  },
+  "fr": {
+   "verdict": "confirmed",
+   "metric": "median_premium_over_cheapest_pre",
+   "value": 1.16,
+   "note": "ex-VAT: pre-event median 1.16x the cheapest country (0% of products cheapest here); vs US 0.88x; on BF 1.27x (vs US 1.10x); tax-inclusive as displayed 1.20x -> 1.29x; n=20 shared products"
+  },
+  "es": {
+   "verdict": "confirmed",
+   "metric": "median_premium_over_cheapest_pre",
+   "value": 1.173,
+   "note": "ex-VAT: pre-event median 1.17x the cheapest country (8% of products cheapest here); vs US 0.87x; on BF 1.25x (vs US 1.04x); tax-inclusive as displayed 1.18x -> 1.20x; n=25 shared products"
+  },
+  "it": {
+   "verdict": "mixed",
+   "metric": "median_premium_over_cheapest_pre",
+   "value": 1.108,
+   "note": "ex-VAT: pre-event median 1.11x the cheapest country (15% of products cheapest here); vs US 0.84x; on BF 1.18x (vs US 1.04x); tax-inclusive as displayed 1.14x -> 1.21x; n=26 shared products"
+  },
+  "ie": {
+   "verdict": "confirmed",
+   "metric": "median_premium_over_cheapest_pre",
+   "value": 1.326,
+   "note": "ex-VAT: pre-event median 1.33x the cheapest country (9% of products cheapest here); vs US 1.01x; on BF 1.32x (vs US 1.02x); tax-inclusive as displayed 1.31x -> 1.32x; n=22 shared products"
+  },
+  "pl": {
+   "verdict": "busted",
+   "metric": "median_premium_over_cheapest_pre",
+   "value": 1.02,
+   "note": "ex-VAT: pre-event median 1.02x the cheapest country (36% of products cheapest here); vs US 0.84x; on BF 1.05x (vs US 0.72x); tax-inclusive as displayed 1.03x -> 1.06x; n=22 shared products"
+  },
+  "se": {
+   "verdict": "mixed",
+   "metric": "median_premium_over_cheapest_pre",
+   "value": 1.139,
+   "note": "ex-VAT: pre-event median 1.14x the cheapest country (15% of products cheapest here); vs US 0.93x; on BF 1.18x (vs US 0.85x); tax-inclusive as displayed 1.18x -> 1.19x; n=26 shared products"
+  },
+  "co.jp": {
+   "verdict": "confirmed",
+   "metric": "median_premium_over_cheapest_pre",
+   "value": 1.414,
+   "note": "ex-VAT: pre-event median 1.41x the cheapest country (4% of products cheapest here); vs US 1.11x; on BF 1.41x (vs US 0.96x); tax-inclusive as displayed 1.25x -> 1.18x; n=24 shared products"
+  },
+  "com.au": {
+   "verdict": "confirmed",
+   "metric": "median_premium_over_cheapest_pre",
+   "value": 1.186,
+   "note": "ex-VAT: pre-event median 1.19x the cheapest country (25% of products cheapest here); vs US 0.96x; on BF 1.20x (vs US 0.97x); tax-inclusive as displayed 1.15x -> 1.15x; n=20 shared products"
+  }
+ },
+ "H16": {
+  "com": {
+   "verdict": "mixed",
+   "metric": "spread_change",
+   "value": -0.128,
+   "note": "all markets: median max/min spread 1.70 -> 1.58; narrowed 36%, widened 36%"
+  },
+  "ca": {
+   "verdict": "mixed",
+   "metric": "spread_change",
+   "value": -0.128,
+   "note": "all markets: median max/min spread 1.70 -> 1.58; narrowed 36%, widened 36%"
+  },
+  "co.uk": {
+   "verdict": "mixed",
+   "metric": "spread_change",
+   "value": -0.128,
+   "note": "all markets: median max/min spread 1.70 -> 1.58; narrowed 36%, widened 36%"
+  },
+  "de": {
+   "verdict": "mixed",
+   "metric": "spread_change",
+   "value": -0.128,
+   "note": "all markets: median max/min spread 1.70 -> 1.58; narrowed 36%, widened 36%"
+  },
+  "fr": {
+   "verdict": "mixed",
+   "metric": "spread_change",
+   "value": -0.128,
+   "note": "all markets: median max/min spread 1.70 -> 1.58; narrowed 36%, widened 36%"
+  },
+  "es": {
+   "verdict": "mixed",
+   "metric": "spread_change",
+   "value": -0.128,
+   "note": "all markets: median max/min spread 1.70 -> 1.58; narrowed 36%, widened 36%"
+  },
+  "it": {
+   "verdict": "mixed",
+   "metric": "spread_change",
+   "value": -0.128,
+   "note": "all markets: median max/min spread 1.70 -> 1.58; narrowed 36%, widened 36%"
+  },
+  "ie": {
+   "verdict": "mixed",
+   "metric": "spread_change",
+   "value": -0.128,
+   "note": "all markets: median max/min spread 1.70 -> 1.58; narrowed 36%, widened 36%"
+  },
+  "pl": {
+   "verdict": "mixed",
+   "metric": "spread_change",
+   "value": -0.128,
+   "note": "all markets: median max/min spread 1.70 -> 1.58; narrowed 36%, widened 36%"
+  },
+  "se": {
+   "verdict": "mixed",
+   "metric": "spread_change",
+   "value": -0.128,
+   "note": "all markets: median max/min spread 1.70 -> 1.58; narrowed 36%, widened 36%"
+  },
+  "co.jp": {
+   "verdict": "mixed",
+   "metric": "spread_change",
+   "value": -0.128,
+   "note": "all markets: median max/min spread 1.70 -> 1.58; narrowed 36%, widened 36%"
+  },
+  "com.au": {
+   "verdict": "mixed",
+   "metric": "spread_change",
+   "value": -0.128,
+   "note": "all markets: median max/min spread 1.70 -> 1.58; narrowed 36%, widened 36%"
+  }
+ },
+ "H17": {
+  "com": {
+   "verdict": "confirmed",
+   "metric": "on_sale_longtail_minus_bestseller_pp",
+   "value": 7.9,
+   "note": "share on sale: bestsellers 55.6%, long tail 63.5%, early deals 72.2%, late-added deals 57.9%, flagship 53.6%"
+  },
+  "ca": {
+   "verdict": "confirmed",
+   "metric": "on_sale_longtail_minus_bestseller_pp",
+   "value": 8.1,
+   "note": "share on sale: bestsellers 51.2%, long tail 59.3%, early deals 65.9%, late-added deals 55.5%, flagship 45.7%"
+  },
+  "co.uk": {
+   "verdict": "confirmed",
+   "metric": "on_sale_longtail_minus_bestseller_pp",
+   "value": 6.0,
+   "note": "share on sale: bestsellers 43.9%, long tail 49.9%, early deals 65.4%, late-added deals 56.7%, flagship 45.9%"
+  },
+  "de": {
+   "verdict": "confirmed",
+   "metric": "on_sale_longtail_minus_bestseller_pp",
+   "value": 29.8,
+   "note": "share on sale: bestsellers 47.3%, long tail 77.0%, early deals 64.7%, late-added deals 62.7%, flagship 42.9%"
+  },
+  "fr": {
+   "verdict": "confirmed",
+   "metric": "on_sale_longtail_minus_bestseller_pp",
+   "value": 10.6,
+   "note": "share on sale: bestsellers 38.6%, long tail 49.2%, early deals 55.8%, late-added deals 23.3%, flagship 44.0%"
+  },
+  "es": {
+   "verdict": "confirmed",
+   "metric": "on_sale_longtail_minus_bestseller_pp",
+   "value": 9.3,
+   "note": "share on sale: bestsellers 43.6%, long tail 52.9%, early deals 54.1%, late-added deals 54.8%, flagship 36.4%"
+  },
+  "it": {
+   "verdict": "confirmed",
+   "metric": "on_sale_longtail_minus_bestseller_pp",
+   "value": 5.5,
+   "note": "share on sale: bestsellers 41.6%, long tail 47.1%, early deals 53.7%, late-added deals 44.6%, flagship 51.8%"
+  },
+  "ie": {
+   "verdict": "busted",
+   "metric": "on_sale_longtail_minus_bestseller_pp",
+   "value": -7.3,
+   "note": "share on sale: bestsellers 35.3%, long tail 28.0%, early deals 43.4%, late-added deals 15.6%, flagship 17.6%"
+  },
+  "pl": {
+   "verdict": "mixed",
+   "metric": "on_sale_longtail_minus_bestseller_pp",
+   "value": 2.0,
+   "note": "share on sale: bestsellers 33.0%, long tail 35.0%, early deals 40.9%, late-added deals 37.2%, flagship 32.0%"
+  },
+  "se": {
+   "verdict": "mixed",
+   "metric": "on_sale_longtail_minus_bestseller_pp",
+   "value": -2.5,
+   "note": "share on sale: bestsellers 37.1%, long tail 34.6%, early deals 47.2%, late-added deals 38.5%, flagship 39.5%"
+  },
+  "co.jp": {
+   "verdict": "mixed",
+   "metric": "on_sale_longtail_minus_bestseller_pp",
+   "value": -1.0,
+   "note": "share on sale: bestsellers 49.5%, long tail 48.6%, early deals 57.6%, late-added deals 74.8%, flagship 39.5%"
+  },
+  "com.au": {
+   "verdict": "mixed",
+   "metric": "on_sale_longtail_minus_bestseller_pp",
+   "value": -2.3,
+   "note": "share on sale: bestsellers 52.0%, long tail 49.6%, early deals 56.4%, late-added deals 39.4%, flagship 33.3%"
+  }
+ },
+ "H18": {
+  "com": {
+   "verdict": "busted",
+   "metric": "devices_on_sale_minus_rest_pp",
+   "value": -13.0,
+   "note": "devices (68): 49% on sale, median cut 28%; rest: 62%, 15%"
+  },
+  "ca": {
+   "verdict": "busted",
+   "metric": "devices_on_sale_minus_rest_pp",
+   "value": -4.6,
+   "note": "devices (136): 51% on sale, median cut 20%; rest: 56%, 15%"
+  },
+  "co.uk": {
+   "verdict": "mixed",
+   "metric": "devices_on_sale_minus_rest_pp",
+   "value": 6.8,
+   "note": "devices (72): 58% on sale, median cut 40%; rest: 52%, 15%"
+  },
+  "de": {
+   "verdict": "mixed",
+   "metric": "devices_on_sale_minus_rest_pp",
+   "value": 5.8,
+   "note": "devices (47): 62% on sale, median cut 33%; rest: 56%, 15%"
+  },
+  "fr": {
+   "verdict": "busted",
+   "metric": "devices_on_sale_minus_rest_pp",
+   "value": -22.4,
+   "note": "devices (350): 23% on sale, median cut 45%; rest: 45%, 13%"
+  },
+  "es": {
+   "verdict": "confirmed",
+   "metric": "devices_on_sale_minus_rest_pp",
+   "value": 28.3,
+   "note": "devices (105): 76% on sale, median cut 44%; rest: 48%, 13%"
+  },
+  "it": {
+   "verdict": "confirmed",
+   "metric": "devices_on_sale_minus_rest_pp",
+   "value": 33.1,
+   "note": "devices (102): 78% on sale, median cut 50%; rest: 45%, 12%"
+  },
+  "ie": {
+   "verdict": "confirmed",
+   "metric": "devices_on_sale_minus_rest_pp",
+   "value": 18.3,
+   "note": "devices (63): 49% on sale, median cut 32%; rest: 31%, 15%"
+  },
+  "pl": {
+   "verdict": "busted",
+   "metric": "devices_on_sale_minus_rest_pp",
+   "value": 0.7,
+   "note": "devices (11): 36% on sale, median cut 45%; rest: 36%, 15%"
+  },
+  "se": {
+   "verdict": "mixed",
+   "metric": "devices_on_sale_minus_rest_pp",
+   "value": 7.0,
+   "note": "devices (13): 46% on sale, median cut 39%; rest: 39%, 14%"
+  },
+  "co.jp": {
+   "verdict": "busted",
+   "metric": "devices_on_sale_minus_rest_pp",
+   "value": -13.5,
+   "note": "devices (89): 43% on sale, median cut 45%; rest: 56%, 16%"
+  },
+  "com.au": {
+   "verdict": "busted",
+   "metric": "devices_on_sale_minus_rest_pp",
+   "value": -10.2,
+   "note": "devices (96): 40% on sale, median cut 32%; rest: 50%, 15%"
+  }
+ },
+ "H19": {
+  "com": {
+   "verdict": "mixed",
+   "metric": "electronics_minus_others_pp",
+   "value": -0.6,
+   "note": "top: phones 74%, beauty 73%; bottom: video_games 48%; electronics/computers/phones avg 65% vs toys/home/beauty 66%"
+  },
+  "ca": {
+   "verdict": "mixed",
+   "metric": "electronics_minus_others_pp",
+   "value": -6.5,
+   "note": "top: computers 62%, health 62%; bottom: phones 30%; electronics/computers/phones avg 49% vs toys/home/beauty 56%"
+  },
+  "co.uk": {
+   "verdict": "mixed",
+   "metric": "electronics_minus_others_pp",
+   "value": -7.2,
+   "note": "top: fashion 61%, toys 59%; bottom: computers 42%; electronics/computers/phones avg 48% vs toys/home/beauty 55%"
+  },
+  "de": {
+   "verdict": "mixed",
+   "metric": "electronics_minus_others_pp",
+   "value": -6.8,
+   "note": "top: fashion 67%, amazon_devices 62%; bottom: health 35%; electronics/computers/phones avg 50% vs toys/home/beauty 57%"
+  },
+  "fr": {
+   "verdict": "mixed",
+   "metric": "electronics_minus_others_pp",
+   "value": -4.9,
+   "note": "top: sports 49%, diy 47%; bottom: amazon_devices 23%; electronics/computers/phones avg 40% vs toys/home/beauty 45%"
+  },
+  "es": {
+   "verdict": "mixed",
+   "metric": "electronics_minus_others_pp",
+   "value": -2.3,
+   "note": "top: amazon_devices 76%, fashion 54%; bottom: phones 39%; electronics/computers/phones avg 46% vs toys/home/beauty 49%"
+  },
+  "it": {
+   "verdict": "mixed",
+   "metric": "electronics_minus_others_pp",
+   "value": -6.4,
+   "note": "top: amazon_devices 78%, fashion 52%; bottom: phones 25%; electronics/computers/phones avg 40% vs toys/home/beauty 46%"
+  },
+  "ie": {
+   "verdict": "mixed",
+   "metric": "electronics_minus_others_pp",
+   "value": -2.5,
+   "note": "top: amazon_devices 49%, fashion 40%; bottom: phones 24%; electronics/computers/phones avg 29% vs toys/home/beauty 32%"
+  },
+  "pl": {
+   "verdict": "mixed",
+   "metric": "electronics_minus_others_pp",
+   "value": 1.9,
+   "note": "top: home_kitchen 41%, electronics 40%; bottom: phones 25%; electronics/computers/phones avg 34% vs toys/home/beauty 32%"
+  },
+  "se": {
+   "verdict": "mixed",
+   "metric": "electronics_minus_others_pp",
+   "value": -6.4,
+   "note": "top: amazon_devices 46%, toys 45%; bottom: phones 19%; electronics/computers/phones avg 35% vs toys/home/beauty 41%"
+  },
+  "co.jp": {
+   "verdict": "mixed",
+   "metric": "electronics_minus_others_pp",
+   "value": 4.1,
+   "note": "top: phones 77%, beauty 71%; bottom: video_games 39%; electronics/computers/phones avg 62% vs toys/home/beauty 58%"
+  },
+  "com.au": {
+   "verdict": "mixed",
+   "metric": "electronics_minus_others_pp",
+   "value": -4.2,
+   "note": "top: health 63%, beauty 62%; bottom: amazon_devices 40%; electronics/computers/phones avg 48% vs toys/home/beauty 52%"
+  }
+ },
+ "H20": {
+  "com": {
+   "verdict": "mixed",
+   "metric": "medcut_lt25_minus_gt100_pp",
+   "value": -0.5,
+   "note": "median cut <25: 16%, 25-100: 15%, 100-500: 17%, >500: 11%; share on sale <25 61% vs 100-500 57%"
+  },
+  "ca": {
+   "verdict": "mixed",
+   "metric": "medcut_lt25_minus_gt100_pp",
+   "value": -1.8,
+   "note": "median cut <25: 16%, 25-100: 16%, 100-500: 18%, >500: 23%; share on sale <25 50% vs 100-500 63%"
+  },
+  "co.uk": {
+   "verdict": "mixed",
+   "metric": "medcut_lt25_minus_gt100_pp",
+   "value": -2.6,
+   "note": "median cut <25: 15%, 25-100: 16%, 100-500: 18%, >500: 10%; share on sale <25 51% vs 100-500 53%"
+  },
+  "de": {
+   "verdict": "mixed",
+   "metric": "medcut_lt25_minus_gt100_pp",
+   "value": 0.3,
+   "note": "median cut <25: 15%, 25-100: 15%, 100-500: 15%, >500: 12%; share on sale <25 54% vs 100-500 52%"
+  },
+  "fr": {
+   "verdict": "mixed",
+   "metric": "medcut_lt25_minus_gt100_pp",
+   "value": -1.1,
+   "note": "median cut <25: 13%, 25-100: 13%, 100-500: 14%, >500: 27%; share on sale <25 40% vs 100-500 51%"
+  },
+  "es": {
+   "verdict": "mixed",
+   "metric": "medcut_lt25_minus_gt100_pp",
+   "value": -1.6,
+   "note": "median cut <25: 13%, 25-100: 13%, 100-500: 15%, >500: 27%; share on sale <25 44% vs 100-500 47%"
+  },
+  "it": {
+   "verdict": "mixed",
+   "metric": "medcut_lt25_minus_gt100_pp",
+   "value": -2.3,
+   "note": "median cut <25: 13%, 25-100: 13%, 100-500: 15%, >500: 12%; share on sale <25 41% vs 100-500 52%"
+  },
+  "ie": {
+   "verdict": "busted",
+   "metric": "medcut_lt25_minus_gt100_pp",
+   "value": -4.2,
+   "note": "median cut <25: 15%, 25-100: 17%, 100-500: 19%, >500: 32%; share on sale <25 33% vs 100-500 51%"
+  },
+  "pl": {
+   "verdict": "confirmed",
+   "metric": "medcut_lt25_minus_gt100_pp",
+   "value": 4.3,
+   "note": "median cut <25: 15%, 25-100: 17%, 100-500: 11%, >500: 7%; share on sale <25 34% vs 100-500 34%"
+  },
+  "se": {
+   "verdict": "mixed",
+   "metric": "medcut_lt25_minus_gt100_pp",
+   "value": -1.3,
+   "note": "median cut <25: 14%, 25-100: 15%, 100-500: 16%, >500: 10%; share on sale <25 36% vs 100-500 45%"
+  },
+  "co.jp": {
+   "verdict": "mixed",
+   "metric": "medcut_lt25_minus_gt100_pp",
+   "value": -2.0,
+   "note": "median cut <25: 15%, 25-100: 16%, 100-500: 17%, >500: 13%; share on sale <25 53% vs 100-500 54%"
+  },
+  "com.au": {
+   "verdict": "busted",
+   "metric": "medcut_lt25_minus_gt100_pp",
+   "value": -5.3,
+   "note": "median cut <25: 15%, 25-100: 15%, 100-500: 20%, >500: 16%; share on sale <25 51% vs 100-500 52%"
+  }
+ },
+ "H21": {
+  "com": {
+   "verdict": "busted",
+   "metric": "blm_on_sale_over_not",
+   "value": 1.33,
+   "note": "median 'bought last month' before the event: on-sale 4000.0 vs not 3000.0 (coverage 91%); median BSR on-sale 859.0 vs not 831.0; median reviews 4819.5 vs 3517.5"
+  },
+  "ca": {
+   "verdict": "busted",
+   "metric": "blm_on_sale_over_not",
+   "value": 1.0,
+   "note": "median 'bought last month' before the event: on-sale 500.0 vs not 500.0 (coverage 79%); median BSR on-sale 663.5 vs not 798.5; median reviews 2052.0 vs 1175.0"
+  },
+  "co.uk": {
+   "verdict": "busted",
+   "metric": "blm_on_sale_over_not",
+   "value": 1.17,
+   "note": "median 'bought last month' before the event: on-sale 700.0 vs not 600.0 (coverage 84%); median BSR on-sale 1193.0 vs not 1574.0; median reviews 1531.5 vs 897.0"
+  },
+  "de": {
+   "verdict": "confirmed",
+   "metric": "blm_on_sale_over_not",
+   "value": 0.62,
+   "note": "median 'bought last month' before the event: on-sale 500.0 vs not 800.0 (coverage 79%); median BSR on-sale 1152.0 vs not 907.5; median reviews 1346.0 vs 1260.0"
+  },
+  "fr": {
+   "verdict": "busted",
+   "metric": "blm_on_sale_over_not",
+   "value": 1.0,
+   "note": "median 'bought last month' before the event: on-sale 300.0 vs not 300.0 (coverage 65%); median BSR on-sale 1366.0 vs not 1771.0; median reviews 1091.0 vs 789.0"
+  },
+  "es": {
+   "verdict": "busted",
+   "metric": "blm_on_sale_over_not",
+   "value": 1.0,
+   "note": "median 'bought last month' before the event: on-sale 100.0 vs not 100.0 (coverage 63%); median BSR on-sale 1097.0 vs not 1219.5; median reviews 1102.0 vs 675.5"
+  },
+  "it": {
+   "verdict": "busted",
+   "metric": "blm_on_sale_over_not",
+   "value": 1.0,
+   "note": "median 'bought last month' before the event: on-sale 300.0 vs not 300.0 (coverage 64%); median BSR on-sale 1204.0 vs not 1325.0; median reviews 1148.5 vs 793.5"
+  },
+  "ie": {
+   "verdict": "busted",
+   "metric": "blm_on_sale_over_not",
+   "value": 1.0,
+   "note": "median 'bought last month' before the event: on-sale 100.0 vs not 100.0 (coverage 20%); median BSR on-sale 723.0 vs not 1595.5; median reviews 1620.0 vs 717.0"
+  },
+  "pl": {
+   "verdict": "busted",
+   "metric": "blm_on_sale_over_not",
+   "value": 1.0,
+   "note": "median 'bought last month' before the event: on-sale 50.0 vs not 50.0 (coverage 20%); median BSR on-sale 1479.0 vs not 2439.0; median reviews 883.0 vs 462.0"
+  },
+  "se": {
+   "verdict": "busted",
+   "metric": "blm_on_sale_over_not",
+   "value": 1.0,
+   "note": "median 'bought last month' before the event: on-sale 100.0 vs not 100.0 (coverage 24%); median BSR on-sale 1006.5 vs not 1713.0; median reviews 1009.5 vs 576.5"
+  },
+  "co.jp": {
+   "verdict": "busted",
+   "metric": "blm_on_sale_over_not",
+   "value": 1.0,
+   "note": "median 'bought last month' before the event: on-sale 1.0 vs not 1.0 (coverage 84%); median BSR on-sale 541.0 vs not 655.0; median reviews 728.5 vs 479.0"
+  },
+  "com.au": {
+   "verdict": "busted",
+   "metric": "blm_on_sale_over_not",
+   "value": 1.5,
+   "note": "median 'bought last month' before the event: on-sale 300.0 vs not 200.0 (coverage 66%); median BSR on-sale 528.0 vs not 1463.5; median reviews 586.0 vs 215.5"
+  }
+ },
+ "H22": {
+  "com": {
+   "verdict": "busted",
+   "metric": "share_ever_unavailable",
+   "value": 0.057,
+   "note": "of 105 deal products checked every 2h (69 checks each): 5.7% ever unavailable, 0.0% unavailable most of the time; stock qty readable for a subset: 7.6% showed 1-5 units left; 65.6% had a per-customer limit"
+  },
+  "ca": {
+   "verdict": "mixed",
+   "metric": "share_ever_unavailable",
+   "value": 0.16,
+   "note": "of 100 deal products checked every 2h (72 checks each): 16.0% ever unavailable, 0.0% unavailable most of the time; stock qty readable for a subset: 9.0% showed 1-5 units left; 47.6% had a per-customer limit"
+  },
+  "co.uk": {
+   "verdict": "busted",
+   "metric": "share_ever_unavailable",
+   "value": 0.089,
+   "note": "of 90 deal products checked every 2h (80 checks each): 8.9% ever unavailable, 1.1% unavailable most of the time; stock qty readable for a subset: 12.2% showed 1-5 units left; 53.3% had a per-customer limit"
+  },
+  "de": {
+   "verdict": "mixed",
+   "metric": "share_ever_unavailable",
+   "value": 0.145,
+   "note": "of 117 deal products checked every 2h (61 checks each): 14.5% ever unavailable, 0.9% unavailable most of the time; stock qty readable for a subset: 10.3% showed 1-5 units left; 69.0% had a per-customer limit"
+  },
+  "fr": {
+   "verdict": "busted",
+   "metric": "share_ever_unavailable",
+   "value": 0.095,
+   "note": "of 105 deal products checked every 2h (68 checks each): 9.5% ever unavailable, 2.9% unavailable most of the time; stock qty readable for a subset: 6.7% showed 1-5 units left; 55.8% had a per-customer limit"
+  },
+  "es": {
+   "verdict": "mixed",
+   "metric": "share_ever_unavailable",
+   "value": 0.213,
+   "note": "of 127 deal products checked every 2h (56 checks each): 21.3% ever unavailable, 1.6% unavailable most of the time; stock qty readable for a subset: 1.6% showed 1-5 units left; 56.1% had a per-customer limit"
+  },
+  "it": {
+   "verdict": "mixed",
+   "metric": "share_ever_unavailable",
+   "value": 0.143,
+   "note": "of 119 deal products checked every 2h (60 checks each): 14.3% ever unavailable, 0.8% unavailable most of the time; stock qty readable for a subset: 10.1% showed 1-5 units left; 56.4% had a per-customer limit"
+  },
+  "ie": {
+   "verdict": "busted",
+   "metric": "share_ever_unavailable",
+   "value": 0.091,
+   "note": "of 99 deal products checked every 2h (72 checks each): 9.1% ever unavailable, 0.0% unavailable most of the time; stock qty readable for a subset: 9.1% showed 1-5 units left; 24.2% had a per-customer limit"
+  },
+  "pl": {
+   "verdict": "busted",
+   "metric": "share_ever_unavailable",
+   "value": 0.048,
+   "note": "of 105 deal products checked every 2h (68 checks each): 4.8% ever unavailable, 0.0% unavailable most of the time; stock qty readable for a subset: 12.4% showed 1-5 units left; 29.4% had a per-customer limit"
+  },
+  "se": {
+   "verdict": "busted",
+   "metric": "share_ever_unavailable",
+   "value": 0.029,
+   "note": "of 102 deal products checked every 2h (70 checks each): 2.9% ever unavailable, 0.0% unavailable most of the time; stock qty readable for a subset: 11.8% showed 1-5 units left; 21.1% had a per-customer limit"
+  },
+  "co.jp": {
+   "verdict": "busted",
+   "metric": "share_ever_unavailable",
+   "value": 0.095,
+   "note": "of 126 deal products checked every 2h (57 checks each): 9.5% ever unavailable, 1.6% unavailable most of the time; stock qty readable for a subset: 18.3% showed 1-5 units left; 46.7% had a per-customer limit"
+  },
+  "com.au": {
+   "verdict": "mixed",
+   "metric": "share_ever_unavailable",
+   "value": 0.127,
+   "note": "of 118 deal products checked every 2h (61 checks each): 12.7% ever unavailable, 0.8% unavailable most of the time; stock qty readable for a subset: 28.8% showed 1-5 units left; 55.4% had a per-customer limit"
+  }
+ },
+ "H23": {
+  "com": {
+   "verdict": "n/a",
+   "metric": null,
+   "value": null,
+   "note": "claimed-percentage not captured"
+  },
+  "ca": {
+   "verdict": "n/a",
+   "metric": null,
+   "value": null,
+   "note": "claimed-percentage not captured"
+  },
+  "co.uk": {
+   "verdict": "n/a",
+   "metric": null,
+   "value": null,
+   "note": "claimed-percentage not captured"
+  },
+  "de": {
+   "verdict": "n/a",
+   "metric": null,
+   "value": null,
+   "note": "claimed-percentage not captured"
+  },
+  "fr": {
+   "verdict": "n/a",
+   "metric": null,
+   "value": null,
+   "note": "claimed-percentage not captured"
+  },
+  "es": {
+   "verdict": "n/a",
+   "metric": null,
+   "value": null,
+   "note": "claimed-percentage not captured"
+  },
+  "it": {
+   "verdict": "n/a",
+   "metric": null,
+   "value": null,
+   "note": "claimed-percentage not captured"
+  },
+  "ie": {
+   "verdict": "n/a",
+   "metric": null,
+   "value": null,
+   "note": "claimed-percentage not captured"
+  },
+  "pl": {
+   "verdict": "n/a",
+   "metric": null,
+   "value": null,
+   "note": "claimed-percentage not captured"
+  },
+  "se": {
+   "verdict": "n/a",
+   "metric": null,
+   "value": null,
+   "note": "claimed-percentage not captured"
+  },
+  "co.jp": {
+   "verdict": "n/a",
+   "metric": null,
+   "value": null,
+   "note": "claimed-percentage not captured"
+  },
+  "com.au": {
+   "verdict": "n/a",
+   "metric": null,
+   "value": null,
+   "note": "claimed-percentage not captured"
+  }
+ },
+ "H26": {
+  "com": {
+   "verdict": "busted",
+   "metric": "amazon_buybox_bf_minus_pre_pp",
+   "value": 0.4,
+   "note": "Amazon itself (no third-party seller named) holds the buy box on 20% of panel Nov 18 -> 21% on BF -> 19% Dec 2; on BF, Amazon sells 14% of on-sale products vs 31% of the rest"
+  },
+  "ca": {
+   "verdict": "busted",
+   "metric": "amazon_buybox_bf_minus_pre_pp",
+   "value": 0.3,
+   "note": "Amazon itself (no third-party seller named) holds the buy box on 25% of panel Nov 18 -> 25% on BF -> 25% Dec 2; on BF, Amazon sells 21% of on-sale products vs 30% of the rest"
+  },
+  "co.uk": {
+   "verdict": "busted",
+   "metric": "amazon_buybox_bf_minus_pre_pp",
+   "value": -1.0,
+   "note": "Amazon itself (no third-party seller named) holds the buy box on 25% of panel Nov 18 -> 24% on BF -> 22% Dec 2; on BF, Amazon sells 22% of on-sale products vs 28% of the rest"
+  },
+  "de": {
+   "verdict": "busted",
+   "metric": "amazon_buybox_bf_minus_pre_pp",
+   "value": -0.5,
+   "note": "Amazon itself (no third-party seller named) holds the buy box on 25% of panel Nov 18 -> 24% on BF -> 22% Dec 2; on BF, Amazon sells 19% of on-sale products vs 30% of the rest"
+  },
+  "fr": {
+   "verdict": "busted",
+   "metric": "amazon_buybox_bf_minus_pre_pp",
+   "value": -0.9,
+   "note": "Amazon itself (no third-party seller named) holds the buy box on 35% of panel Nov 18 -> 34% on BF -> 34% Dec 2; on BF, Amazon sells 26% of on-sale products vs 40% of the rest"
+  },
+  "es": {
+   "verdict": "busted",
+   "metric": "amazon_buybox_bf_minus_pre_pp",
+   "value": -0.5,
+   "note": "Amazon itself (no third-party seller named) holds the buy box on 29% of panel Nov 18 -> 28% on BF -> 28% Dec 2; on BF, Amazon sells 25% of on-sale products vs 31% of the rest"
+  },
+  "it": {
+   "verdict": "busted",
+   "metric": "amazon_buybox_bf_minus_pre_pp",
+   "value": -1.3,
+   "note": "Amazon itself (no third-party seller named) holds the buy box on 32% of panel Nov 18 -> 30% on BF -> 29% Dec 2; on BF, Amazon sells 29% of on-sale products vs 31% of the rest"
+  },
+  "ie": {
+   "verdict": "busted",
+   "metric": "amazon_buybox_bf_minus_pre_pp",
+   "value": -0.5,
+   "note": "Amazon itself (no third-party seller named) holds the buy box on 36% of panel Nov 18 -> 35% on BF -> 35% Dec 2; on BF, Amazon sells 35% of on-sale products vs 35% of the rest"
+  },
+  "pl": {
+   "verdict": "busted",
+   "metric": "amazon_buybox_bf_minus_pre_pp",
+   "value": -1.1,
+   "note": "Amazon itself (no third-party seller named) holds the buy box on 33% of panel Nov 18 -> 32% on BF -> 32% Dec 2; on BF, Amazon sells 29% of on-sale products vs 34% of the rest"
+  },
+  "se": {
+   "verdict": "busted",
+   "metric": "amazon_buybox_bf_minus_pre_pp",
+   "value": -0.9,
+   "note": "Amazon itself (no third-party seller named) holds the buy box on 32% of panel Nov 18 -> 31% on BF -> 31% Dec 2; on BF, Amazon sells 27% of on-sale products vs 33% of the rest"
+  },
+  "co.jp": {
+   "verdict": "busted",
+   "metric": "amazon_buybox_bf_minus_pre_pp",
+   "value": 3.1,
+   "note": "Amazon itself (no third-party seller named) holds the buy box on 31% of panel Nov 18 -> 34% on BF -> 33% Dec 2; on BF, Amazon sells 31% of on-sale products vs 38% of the rest"
+  },
+  "com.au": {
+   "verdict": "busted",
+   "metric": "amazon_buybox_bf_minus_pre_pp",
+   "value": 0.8,
+   "note": "Amazon itself (no third-party seller named) holds the buy box on 27% of panel Nov 18 -> 28% on BF -> 27% Dec 2; on BF, Amazon sells 29% of on-sale products vs 27% of the rest"
+  }
+ },
+ "H27": {
+  "com": {
+   "verdict": "busted",
+   "metric": "share_fewer_offers",
+   "value": 0.207,
+   "note": "of 2182 products with an offer count both days: 21% had fewer offers on BF than Nov 18, 24% more; median change +0"
+  },
+  "ca": {
+   "verdict": "busted",
+   "metric": "share_fewer_offers",
+   "value": 0.146,
+   "note": "of 884 products with an offer count both days: 15% had fewer offers on BF than Nov 18, 20% more; median change +0"
+  },
+  "co.uk": {
+   "verdict": "busted",
+   "metric": "share_fewer_offers",
+   "value": 0.216,
+   "note": "of 2201 products with an offer count both days: 22% had fewer offers on BF than Nov 18, 28% more; median change +0"
+  },
+  "de": {
+   "verdict": "busted",
+   "metric": "share_fewer_offers",
+   "value": 0.25,
+   "note": "of 2416 products with an offer count both days: 25% had fewer offers on BF than Nov 18, 27% more; median change +0"
+  },
+  "fr": {
+   "verdict": "busted",
+   "metric": "share_fewer_offers",
+   "value": 0.215,
+   "note": "of 2070 products with an offer count both days: 21% had fewer offers on BF than Nov 18, 23% more; median change +0"
+  },
+  "es": {
+   "verdict": "mixed",
+   "metric": "share_fewer_offers",
+   "value": 0.234,
+   "note": "of 1980 products with an offer count both days: 23% had fewer offers on BF than Nov 18, 23% more; median change +0"
+  },
+  "it": {
+   "verdict": "mixed",
+   "metric": "share_fewer_offers",
+   "value": 0.248,
+   "note": "of 2328 products with an offer count both days: 25% had fewer offers on BF than Nov 18, 24% more; median change +0"
+  },
+  "ie": {
+   "verdict": "busted",
+   "metric": "share_fewer_offers",
+   "value": 0.148,
+   "note": "of 791 products with an offer count both days: 15% had fewer offers on BF than Nov 18, 15% more; median change +0"
+  },
+  "pl": {
+   "verdict": "mixed",
+   "metric": "share_fewer_offers",
+   "value": 0.201,
+   "note": "of 657 products with an offer count both days: 20% had fewer offers on BF than Nov 18, 17% more; median change +0"
+  },
+  "se": {
+   "verdict": "mixed",
+   "metric": "share_fewer_offers",
+   "value": 0.201,
+   "note": "of 667 products with an offer count both days: 20% had fewer offers on BF than Nov 18, 16% more; median change +0"
+  },
+  "co.jp": {
+   "verdict": "mixed",
+   "metric": "share_fewer_offers",
+   "value": 0.278,
+   "note": "of 1134 products with an offer count both days: 28% had fewer offers on BF than Nov 18, 23% more; median change +0"
+  },
+  "com.au": {
+   "verdict": "mixed",
+   "metric": "share_fewer_offers",
+   "value": 0.157,
+   "note": "of 611 products with an offer count both days: 16% had fewer offers on BF than Nov 18, 13% more; median change +0"
+  }
+ },
+ "H28": {
+  "com": {
+   "verdict": "n/a",
+   "metric": null,
+   "value": null,
+   "note": "probe prefixes were all 'black friday <letter>', so every suggestion mentions it by construction; the data answers 'what do shoppers pair with Black Friday' instead (see h28 suggestions table)"
+  },
+  "ca": {
+   "verdict": "n/a",
+   "metric": null,
+   "value": null,
+   "note": "probe prefixes were all 'black friday <letter>', so every suggestion mentions it by construction; the data answers 'what do shoppers pair with Black Friday' instead (see h28 suggestions table)"
+  },
+  "co.uk": {
+   "verdict": "n/a",
+   "metric": null,
+   "value": null,
+   "note": "probe prefixes were all 'black friday <letter>', so every suggestion mentions it by construction; the data answers 'what do shoppers pair with Black Friday' instead (see h28 suggestions table)"
+  },
+  "de": {
+   "verdict": "n/a",
+   "metric": null,
+   "value": null,
+   "note": "probe prefixes were all 'black friday <letter>', so every suggestion mentions it by construction; the data answers 'what do shoppers pair with Black Friday' instead (see h28 suggestions table)"
+  },
+  "fr": {
+   "verdict": "n/a",
+   "metric": null,
+   "value": null,
+   "note": "probe prefixes were all 'black friday <letter>', so every suggestion mentions it by construction; the data answers 'what do shoppers pair with Black Friday' instead (see h28 suggestions table)"
+  },
+  "es": {
+   "verdict": "n/a",
+   "metric": null,
+   "value": null,
+   "note": "probe prefixes were all 'black friday <letter>', so every suggestion mentions it by construction; the data answers 'what do shoppers pair with Black Friday' instead (see h28 suggestions table)"
+  },
+  "it": {
+   "verdict": "n/a",
+   "metric": null,
+   "value": null,
+   "note": "probe prefixes were all 'black friday <letter>', so every suggestion mentions it by construction; the data answers 'what do shoppers pair with Black Friday' instead (see h28 suggestions table)"
+  },
+  "ie": {
+   "verdict": "n/a",
+   "metric": null,
+   "value": null,
+   "note": "probe prefixes were all 'black friday <letter>', so every suggestion mentions it by construction; the data answers 'what do shoppers pair with Black Friday' instead (see h28 suggestions table)"
+  },
+  "pl": {
+   "verdict": "n/a",
+   "metric": null,
+   "value": null,
+   "note": "probe prefixes were all 'black friday <letter>', so every suggestion mentions it by construction; the data answers 'what do shoppers pair with Black Friday' instead (see h28 suggestions table)"
+  },
+  "se": {
+   "verdict": "n/a",
+   "metric": null,
+   "value": null,
+   "note": "probe prefixes were all 'black friday <letter>', so every suggestion mentions it by construction; the data answers 'what do shoppers pair with Black Friday' instead (see h28 suggestions table)"
+  },
+  "co.jp": {
+   "verdict": "n/a",
+   "metric": null,
+   "value": null,
+   "note": "probe prefixes were all 'black friday <letter>', so every suggestion mentions it by construction; the data answers 'what do shoppers pair with Black Friday' instead (see h28 suggestions table)"
+  },
+  "com.au": {
+   "verdict": "n/a",
+   "metric": null,
+   "value": null,
+   "note": "probe prefixes were all 'black friday <letter>', so every suggestion mentions it by construction; the data answers 'what do shoppers pair with Black Friday' instead (see h28 suggestions table)"
+  }
+ },
+ "H29": {
+  "com": {
+   "verdict": "confirmed",
+   "metric": "share_cn_sellers",
+   "value": 0.772,
+   "note": "77% of 1674 profiled third-party sellers registered in China/HK"
+  },
+  "ca": {
+   "verdict": "n/a",
+   "metric": "share_cn_sellers",
+   "value": null,
+   "note": "no seller profiles"
+  },
+  "co.uk": {
+   "verdict": "confirmed",
+   "metric": "share_cn_sellers",
+   "value": 0.734,
+   "note": "73% of 1438 profiled third-party sellers registered in China/HK"
+  },
+  "de": {
+   "verdict": "confirmed",
+   "metric": "share_cn_sellers",
+   "value": 0.738,
+   "note": "74% of 1477 profiled third-party sellers registered in China/HK"
+  },
+  "fr": {
+   "verdict": "n/a",
+   "metric": "share_cn_sellers",
+   "value": null,
+   "note": "no seller profiles"
+  },
+  "es": {
+   "verdict": "confirmed",
+   "metric": "share_cn_sellers",
+   "value": 0.77,
+   "note": "77% of 1454 profiled third-party sellers registered in China/HK"
+  },
+  "it": {
+   "verdict": "confirmed",
+   "metric": "share_cn_sellers",
+   "value": 0.652,
+   "note": "65% of 1370 profiled third-party sellers registered in China/HK"
+  },
+  "ie": {
+   "verdict": "confirmed",
+   "metric": "share_cn_sellers",
+   "value": 0.606,
+   "note": "61% of 345 profiled third-party sellers registered in China/HK"
+  },
+  "pl": {
+   "verdict": "confirmed",
+   "metric": "share_cn_sellers",
+   "value": 0.787,
+   "note": "79% of 761 profiled third-party sellers registered in China/HK"
+  },
+  "se": {
+   "verdict": "confirmed",
+   "metric": "share_cn_sellers",
+   "value": 0.849,
+   "note": "85% of 997 profiled third-party sellers registered in China/HK"
+  },
+  "co.jp": {
+   "verdict": "n/a",
+   "metric": "share_cn_sellers",
+   "value": null,
+   "note": "no seller profiles"
+  },
+  "com.au": {
+   "verdict": "n/a",
+   "metric": "share_cn_sellers",
+   "value": null,
+   "note": "no seller profiles"
+  }
+ },
+ "B1": {
+  "com": {
+   "verdict": "confirmed",
+   "metric": "new_deals_dec1",
+   "value": 1261,
+   "note": "1261 deals first seen Dec 1 (5% of their products had already been deals Nov 20-30); of the 5% in our panel, 70% were >=5% below their pre-event price on Dec 1 (median real change +10%, median badge 25%), 6% were dearer"
+  },
+  "ca": {
+   "verdict": "confirmed",
+   "metric": "new_deals_dec1",
+   "value": 509,
+   "note": "509 deals first seen Dec 1 (10% of their products had already been deals Nov 20-30); of the 5% in our panel, 76% were >=5% below their pre-event price on Dec 1 (median real change +12%, median badge 20%), 4% were dearer"
+  },
+  "co.uk": {
+   "verdict": "confirmed",
+   "metric": "new_deals_dec1",
+   "value": 1215,
+   "note": "1215 deals first seen Dec 1 (2% of their products had already been deals Nov 20-30); of the 7% in our panel, 49% were >=5% below their pre-event price on Dec 1 (median real change +5%, median badge 26%), 1% were dearer"
+  },
+  "de": {
+   "verdict": "confirmed",
+   "metric": "new_deals_dec1",
+   "value": 1552,
+   "note": "1552 deals first seen Dec 1 (3% of their products had already been deals Nov 20-30); of the 4% in our panel, 44% were >=5% below their pre-event price on Dec 1 (median real change +2%, median badge 25%), 1% were dearer"
+  },
+  "fr": {
+   "verdict": "confirmed",
+   "metric": "new_deals_dec1",
+   "value": 1319,
+   "note": "1319 deals first seen Dec 1 (4% of their products had already been deals Nov 20-30); of the 3% in our panel, 92% were >=5% below their pre-event price on Dec 1 (median real change +12%, median badge 19%), 3% were dearer"
+  },
+  "es": {
+   "verdict": "confirmed",
+   "metric": "new_deals_dec1",
+   "value": 1299,
+   "note": "1299 deals first seen Dec 1 (5% of their products had already been deals Nov 20-30); of the 4% in our panel, 84% were >=5% below their pre-event price on Dec 1 (median real change +6%, median badge 19%), 1% were dearer"
+  },
+  "it": {
+   "verdict": "confirmed",
+   "metric": "new_deals_dec1",
+   "value": 1183,
+   "note": "1183 deals first seen Dec 1 (5% of their products had already been deals Nov 20-30); of the 3% in our panel, 88% were >=5% below their pre-event price on Dec 1 (median real change +10%, median badge 20%), 0% were dearer"
+  },
+  "ie": {
+   "verdict": "confirmed",
+   "metric": "new_deals_dec1",
+   "value": 982,
+   "note": "982 deals first seen Dec 1 (2% of their products had already been deals Nov 20-30); of the 3% in our panel, 55% were >=5% below their pre-event price on Dec 1 (median real change +5%, median badge 14%), 8% were dearer"
+  },
+  "pl": {
+   "verdict": "confirmed",
+   "metric": "new_deals_dec1",
+   "value": 1119,
+   "note": "1119 deals first seen Dec 1 (2% of their products had already been deals Nov 20-30); of the 3% in our panel, 73% were >=5% below their pre-event price on Dec 1 (median real change +6%, median badge 5%), 5% were dearer"
+  },
+  "se": {
+   "verdict": "confirmed",
+   "metric": "new_deals_dec1",
+   "value": 964,
+   "note": "964 deals first seen Dec 1 (1% of their products had already been deals Nov 20-30); of the 2% in our panel, 79% were >=5% below their pre-event price on Dec 1 (median real change +5%, median badge 19%), 0% were dearer"
+  },
+  "co.jp": {
+   "verdict": "mixed",
+   "metric": "new_deals_dec1",
+   "value": 250,
+   "note": "250 deals first seen Dec 1 (5% of their products had already been deals Nov 20-30); of the 4% in our panel, 79% were >=5% below their pre-event price on Dec 1 (median real change +14%, median badge 33%), 0% were dearer"
+  },
+  "com.au": {
+   "verdict": "confirmed",
+   "metric": "new_deals_dec1",
+   "value": 1346,
+   "note": "1346 deals first seen Dec 1 (3% of their products had already been deals Nov 20-30); of the 3% in our panel, 45% were >=5% below their pre-event price on Dec 1 (median real change +0%, median badge 30%), 27% were dearer"
+  }
+ },
+ "B2": {
+  "com": {
+   "verdict": "mixed",
+   "metric": "bf_dearer_than_early_share",
+   "value": 0.305,
+   "note": "of 1379 'early deal' products, 44% were >=5% cheaper on Nov 1-4 than in the Nov 5-18 baseline; among those, on BF 67% were cheaper than in early Nov, 3% the same, 30% dearer (median BF/early-Nov 0.95)"
+  },
+  "ca": {
+   "verdict": "mixed",
+   "metric": "bf_dearer_than_early_share",
+   "value": 0.333,
+   "note": "of 441 'early deal' products, 48% were >=5% cheaper on Nov 1-4 than in the Nov 5-18 baseline; among those, on BF 59% were cheaper than in early Nov, 8% the same, 33% dearer (median BF/early-Nov 0.95)"
+  },
+  "co.uk": {
+   "verdict": "mixed",
+   "metric": "bf_dearer_than_early_share",
+   "value": 0.318,
+   "note": "of 1299 'early deal' products, 48% were >=5% cheaper on Nov 1-4 than in the Nov 5-18 baseline; among those, on BF 63% were cheaper than in early Nov, 5% the same, 32% dearer (median BF/early-Nov 0.95)"
+  },
+  "de": {
+   "verdict": "mixed",
+   "metric": "bf_dearer_than_early_share",
+   "value": 0.307,
+   "note": "of 1926 'early deal' products, 46% were >=5% cheaper on Nov 1-4 than in the Nov 5-18 baseline; among those, on BF 65% were cheaper than in early Nov, 4% the same, 31% dearer (median BF/early-Nov 0.95)"
+  },
+  "fr": {
+   "verdict": "confirmed",
+   "metric": "bf_dearer_than_early_share",
+   "value": 0.441,
+   "note": "of 1280 'early deal' products, 50% were >=5% cheaper on Nov 1-4 than in the Nov 5-18 baseline; among those, on BF 53% were cheaper than in early Nov, 3% the same, 44% dearer (median BF/early-Nov 0.95)"
+  },
+  "es": {
+   "verdict": "confirmed",
+   "metric": "bf_dearer_than_early_share",
+   "value": 0.473,
+   "note": "of 1274 'early deal' products, 54% were >=5% cheaper on Nov 1-4 than in the Nov 5-18 baseline; among those, on BF 50% were cheaper than in early Nov, 3% the same, 47% dearer (median BF/early-Nov 0.97)"
+  },
+  "it": {
+   "verdict": "confirmed",
+   "metric": "bf_dearer_than_early_share",
+   "value": 0.477,
+   "note": "of 1297 'early deal' products, 51% were >=5% cheaper on Nov 1-4 than in the Nov 5-18 baseline; among those, on BF 50% were cheaper than in early Nov, 2% the same, 48% dearer (median BF/early-Nov 0.98)"
+  },
+  "ie": {
+   "verdict": "confirmed",
+   "metric": "bf_dearer_than_early_share",
+   "value": 0.565,
+   "note": "of 468 'early deal' products, 49% were >=5% cheaper on Nov 1-4 than in the Nov 5-18 baseline; among those, on BF 39% were cheaper than in early Nov, 4% the same, 57% dearer (median BF/early-Nov 1.08)"
+  },
+  "pl": {
+   "verdict": "confirmed",
+   "metric": "bf_dearer_than_early_share",
+   "value": 0.538,
+   "note": "of 447 'early deal' products, 56% were >=5% cheaper on Nov 1-4 than in the Nov 5-18 baseline; among those, on BF 44% were cheaper than in early Nov, 2% the same, 54% dearer (median BF/early-Nov 1.05)"
+  },
+  "se": {
+   "verdict": "confirmed",
+   "metric": "bf_dearer_than_early_share",
+   "value": 0.507,
+   "note": "of 416 'early deal' products, 52% were >=5% cheaper on Nov 1-4 than in the Nov 5-18 baseline; among those, on BF 48% were cheaper than in early Nov, 1% the same, 51% dearer (median BF/early-Nov 1.04)"
+  },
+  "co.jp": {
+   "verdict": "mixed",
+   "metric": "bf_dearer_than_early_share",
+   "value": 0.203,
+   "note": "of 438 'early deal' products, 55% were >=5% cheaper on Nov 1-4 than in the Nov 5-18 baseline; among those, on BF 46% were cheaper than in early Nov, 33% the same, 20% dearer (median BF/early-Nov 0.98)"
+  },
+  "com.au": {
+   "verdict": "confirmed",
+   "metric": "bf_dearer_than_early_share",
+   "value": 0.404,
+   "note": "of 443 'early deal' products, 50% were >=5% cheaper on Nov 1-4 than in the Nov 5-18 baseline; among those, on BF 28% were cheaper than in early Nov, 31% the same, 40% dearer (median BF/early-Nov 1.00)"
+  }
+ },
+ "B3": {
+  "com": {
+   "verdict": "busted",
+   "metric": "badge_minus_real_pp",
+   "value": 8.1,
+   "note": "138 deals-page products in panel on BF: median badge 32%, median real cut 20%; badge >= 2x real for 36%; 10% not even 5% below their pre-event price; 40% of deal reference prices above any pre-event price"
+  },
+  "ca": {
+   "verdict": "confirmed",
+   "metric": "badge_minus_real_pp",
+   "value": 1.5,
+   "note": "107 deals-page products in panel on BF: median badge 28%, median real cut 18%; badge >= 2x real for 31%; 20% not even 5% below their pre-event price; 24% of deal reference prices above any pre-event price"
+  },
+  "co.uk": {
+   "verdict": "busted",
+   "metric": "badge_minus_real_pp",
+   "value": 16.9,
+   "note": "150 deals-page products in panel on BF: median badge 35%, median real cut 15%; badge >= 2x real for 54%; 23% not even 5% below their pre-event price; 57% of deal reference prices above any pre-event price"
+  },
+  "de": {
+   "verdict": "busted",
+   "metric": "badge_minus_real_pp",
+   "value": 20.6,
+   "note": "115 deals-page products in panel on BF: median badge 31%, median real cut 10%; badge >= 2x real for 65%; 30% not even 5% below their pre-event price; 54% of deal reference prices above any pre-event price"
+  },
+  "fr": {
+   "verdict": "mixed",
+   "metric": "badge_minus_real_pp",
+   "value": 4.8,
+   "note": "89 deals-page products in panel on BF: median badge 29%, median real cut 15%; badge >= 2x real for 36%; 16% not even 5% below their pre-event price; 38% of deal reference prices above any pre-event price"
+  },
+  "es": {
+   "verdict": "busted",
+   "metric": "badge_minus_real_pp",
+   "value": 7.9,
+   "note": "113 deals-page products in panel on BF: median badge 31%, median real cut 14%; badge >= 2x real for 42%; 25% not even 5% below their pre-event price; 45% of deal reference prices above any pre-event price"
+  },
+  "it": {
+   "verdict": "busted",
+   "metric": "badge_minus_real_pp",
+   "value": 6.4,
+   "note": "113 deals-page products in panel on BF: median badge 33%, median real cut 15%; badge >= 2x real for 40%; 22% not even 5% below their pre-event price; 44% of deal reference prices above any pre-event price"
+  },
+  "ie": {
+   "verdict": "busted",
+   "metric": "badge_minus_real_pp",
+   "value": 5.9,
+   "note": "124 deals-page products in panel on BF: median badge 25%, median real cut 11%; badge >= 2x real for 40%; 33% not even 5% below their pre-event price; 37% of deal reference prices above any pre-event price"
+  },
+  "pl": {
+   "verdict": "confirmed",
+   "metric": "badge_minus_real_pp",
+   "value": -0.4,
+   "note": "83 deals-page products in panel on BF: median badge 11%, median real cut 17%; badge >= 2x real for 11%; 12% not even 5% below their pre-event price; 0% of deal reference prices above any pre-event price"
+  },
+  "se": {
+   "verdict": "confirmed",
+   "metric": "badge_minus_real_pp",
+   "value": 0.0,
+   "note": "103 deals-page products in panel on BF: median badge 19%, median real cut 17%; badge >= 2x real for 11%; 8% not even 5% below their pre-event price; 10% of deal reference prices above any pre-event price"
+  },
+  "co.jp": {
+   "verdict": "confirmed",
+   "metric": "badge_minus_real_pp",
+   "value": -0.0,
+   "note": "97 deals-page products in panel on BF: median badge 23%, median real cut 20%; badge >= 2x real for 8%; 4% not even 5% below their pre-event price; 19% of deal reference prices above any pre-event price"
+  },
+  "com.au": {
+   "verdict": "busted",
+   "metric": "badge_minus_real_pp",
+   "value": 15.0,
+   "note": "91 deals-page products in panel on BF: median badge 36%, median real cut 16%; badge >= 2x real for 46%; 9% not even 5% below their pre-event price; 62% of deal reference prices above any pre-event price"
+  }
+ },
+ "B4": {
+  "com": {
+   "verdict": "mixed",
+   "metric": "spearman_pos_real",
+   "value": -0.149,
+   "note": "rank vs real cut rho=-0.15, rank vs badge rho=-0.27; median real cut top 50: 26% vs rank 201+: 19%; badge top 50 40% vs 201+ 29%"
+  },
+  "ca": {
+   "verdict": "mixed",
+   "metric": "spearman_pos_real",
+   "value": -0.032,
+   "note": "rank vs real cut rho=-0.03, rank vs badge rho=-0.14; median real cut top 50: 19% vs rank 201+: 19%; badge top 50 30% vs 201+ 26%"
+  },
+  "co.uk": {
+   "verdict": "busted",
+   "metric": "spearman_pos_real",
+   "value": -0.272,
+   "note": "rank vs real cut rho=-0.27, rank vs badge rho=-0.25; median real cut top 50: 28% vs rank 201+: 13%; badge top 50 40% vs 201+ 32%"
+  },
+  "de": {
+   "verdict": "busted",
+   "metric": "spearman_pos_real",
+   "value": -0.158,
+   "note": "rank vs real cut rho=-0.16, rank vs badge rho=-0.13; median real cut top 50: 14% vs rank 201+: 10%; badge top 50 29% vs 201+ 30%"
+  },
+  "fr": {
+   "verdict": "busted",
+   "metric": "spearman_pos_real",
+   "value": -0.31,
+   "note": "rank vs real cut rho=-0.31, rank vs badge rho=-0.19; median real cut top 50: 25% vs rank 201+: 10%; badge top 50 36% vs 201+ 27%"
+  },
+  "es": {
+   "verdict": "mixed",
+   "metric": "spearman_pos_real",
+   "value": -0.12,
+   "note": "rank vs real cut rho=-0.12, rank vs badge rho=-0.16; median real cut top 50: 19% vs rank 201+: 11%; badge top 50 36% vs 201+ 29%"
+  },
+  "it": {
+   "verdict": "busted",
+   "metric": "spearman_pos_real",
+   "value": -0.167,
+   "note": "rank vs real cut rho=-0.17, rank vs badge rho=-0.24; median real cut top 50: 15% vs rank 201+: 14%; badge top 50 42% vs 201+ 29%"
+  },
+  "ie": {
+   "verdict": "mixed",
+   "metric": "spearman_pos_real",
+   "value": -0.102,
+   "note": "rank vs real cut rho=-0.10, rank vs badge rho=-0.32; median real cut top 50: 19% vs rank 201+: 10%; badge top 50 34% vs 201+ 23%"
+  },
+  "pl": {
+   "verdict": "mixed",
+   "metric": "spearman_pos_real",
+   "value": -0.114,
+   "note": "rank vs real cut rho=-0.11, rank vs badge rho=-0.17; median real cut top 50: 22% vs rank 201+: 15%; badge top 50 19% vs 201+ 10%"
+  },
+  "se": {
+   "verdict": "mixed",
+   "metric": "spearman_pos_real",
+   "value": -0.028,
+   "note": "rank vs real cut rho=-0.03, rank vs badge rho=-0.14; median real cut top 50: 17% vs rank 201+: 18%; badge top 50 16% vs 201+ 16%"
+  },
+  "co.jp": {
+   "verdict": "busted",
+   "metric": "spearman_pos_real",
+   "value": -0.295,
+   "note": "rank vs real cut rho=-0.30, rank vs badge rho=-0.29; median real cut top 50: 21% vs rank 201+: 19%; badge top 50 27% vs 201+ 20%"
+  },
+  "com.au": {
+   "verdict": "busted",
+   "metric": "spearman_pos_real",
+   "value": -0.34,
+   "note": "rank vs real cut rho=-0.34, rank vs badge rho=-0.12; median real cut top 50: 25% vs rank 201+: 15%; badge top 50 40% vs 201+ 34%"
+  }
+ },
+ "B5": {
+  "com": {
+   "verdict": "busted",
+   "metric": "sponsored_event_minus_pre_pp",
+   "value": -0.4,
+   "note": "sponsored slots on the hub listing pages: 1.5% pre-event -> 1.1% during the event (BF 2.9%)"
+  },
+  "ca": {
+   "verdict": "mixed",
+   "metric": "sponsored_event_minus_pre_pp",
+   "value": 0.3,
+   "note": "sponsored slots on the hub listing pages: 0.9% pre-event -> 1.1% during the event (BF 2.0%)"
+  },
+  "co.uk": {
+   "verdict": "busted",
+   "metric": "sponsored_event_minus_pre_pp",
+   "value": -0.3,
+   "note": "sponsored slots on the hub listing pages: 3.3% pre-event -> 3.0% during the event (BF 7.4%)"
+  },
+  "de": {
+   "verdict": "busted",
+   "metric": "sponsored_event_minus_pre_pp",
+   "value": -2.0,
+   "note": "sponsored slots on the hub listing pages: 2.9% pre-event -> 0.8% during the event (BF 0.0%)"
+  },
+  "fr": {
+   "verdict": "busted",
+   "metric": "sponsored_event_minus_pre_pp",
+   "value": -1.1,
+   "note": "sponsored slots on the hub listing pages: 1.7% pre-event -> 0.6% during the event (BF 0.0%)"
+  },
+  "es": {
+   "verdict": "mixed",
+   "metric": "sponsored_event_minus_pre_pp",
+   "value": 0.3,
+   "note": "sponsored slots on the hub listing pages: 1.5% pre-event -> 1.8% during the event (BF 0.0%)"
+  },
+  "it": {
+   "verdict": "mixed",
+   "metric": "sponsored_event_minus_pre_pp",
+   "value": 0.4,
+   "note": "sponsored slots on the hub listing pages: 1.7% pre-event -> 2.1% during the event (BF 3.9%)"
+  },
+  "ie": {
+   "verdict": "busted",
+   "metric": "sponsored_event_minus_pre_pp",
+   "value": -0.1,
+   "note": "sponsored slots on the hub listing pages: 0.7% pre-event -> 0.6% during the event (BF 0.0%)"
+  },
+  "pl": {
+   "verdict": "busted",
+   "metric": "sponsored_event_minus_pre_pp",
+   "value": -0.2,
+   "note": "sponsored slots on the hub listing pages: 1.1% pre-event -> 0.9% during the event (BF 0.0%)"
+  },
+  "se": {
+   "verdict": "mixed",
+   "metric": "sponsored_event_minus_pre_pp",
+   "value": 0.0,
+   "note": "sponsored slots on the hub listing pages: 1.0% pre-event -> 1.1% during the event (BF 0.0%)"
+  },
+  "co.jp": {
+   "verdict": "busted",
+   "metric": "sponsored_event_minus_pre_pp",
+   "value": -0.3,
+   "note": "sponsored slots on the hub listing pages: 0.7% pre-event -> 0.4% during the event (BF 0.0%)"
+  },
+  "com.au": {
+   "verdict": "mixed",
+   "metric": "sponsored_event_minus_pre_pp",
+   "value": 0.6,
+   "note": "sponsored slots on the hub listing pages: 1.2% pre-event -> 1.8% during the event (BF 0.0%)"
+  }
+ },
+ "B6": {
+  "com": {
+   "verdict": "confirmed",
+   "metric": "bsr_improved_on_sale_minus_not_pp",
+   "value": 36.0,
+   "note": "bestseller rank improved Nov 18->Nov 30 for 54% of on-sale products vs 18% of the rest; 'bought last month' rose for 56% vs 30%"
+  },
+  "ca": {
+   "verdict": "confirmed",
+   "metric": "bsr_improved_on_sale_minus_not_pp",
+   "value": 34.5,
+   "note": "bestseller rank improved Nov 18->Nov 30 for 55% of on-sale products vs 21% of the rest; 'bought last month' rose for 65% vs 36%"
+  },
+  "co.uk": {
+   "verdict": "confirmed",
+   "metric": "bsr_improved_on_sale_minus_not_pp",
+   "value": 35.7,
+   "note": "bestseller rank improved Nov 18->Nov 30 for 64% of on-sale products vs 29% of the rest; 'bought last month' rose for 56% vs 34%"
+  },
+  "de": {
+   "verdict": "confirmed",
+   "metric": "bsr_improved_on_sale_minus_not_pp",
+   "value": 33.3,
+   "note": "bestseller rank improved Nov 18->Nov 30 for 60% of on-sale products vs 26% of the rest; 'bought last month' rose for 63% vs 40%"
+  },
+  "fr": {
+   "verdict": "confirmed",
+   "metric": "bsr_improved_on_sale_minus_not_pp",
+   "value": 25.4,
+   "note": "bestseller rank improved Nov 18->Nov 30 for 57% of on-sale products vs 31% of the rest; 'bought last month' rose for 53% vs 31%"
+  },
+  "es": {
+   "verdict": "confirmed",
+   "metric": "bsr_improved_on_sale_minus_not_pp",
+   "value": 35.0,
+   "note": "bestseller rank improved Nov 18->Nov 30 for 63% of on-sale products vs 28% of the rest; 'bought last month' rose for 50% vs 28%"
+  },
+  "it": {
+   "verdict": "confirmed",
+   "metric": "bsr_improved_on_sale_minus_not_pp",
+   "value": 35.6,
+   "note": "bestseller rank improved Nov 18->Nov 30 for 61% of on-sale products vs 26% of the rest; 'bought last month' rose for 59% vs 31%"
+  },
+  "ie": {
+   "verdict": "confirmed",
+   "metric": "bsr_improved_on_sale_minus_not_pp",
+   "value": 22.1,
+   "note": "bestseller rank improved Nov 18->Nov 30 for 57% of on-sale products vs 35% of the rest; 'bought last month' rose for 64% vs 42%"
+  },
+  "pl": {
+   "verdict": "confirmed",
+   "metric": "bsr_improved_on_sale_minus_not_pp",
+   "value": 28.7,
+   "note": "bestseller rank improved Nov 18->Nov 30 for 59% of on-sale products vs 30% of the rest; 'bought last month' rose for 35% vs 20%"
+  },
+  "se": {
+   "verdict": "confirmed",
+   "metric": "bsr_improved_on_sale_minus_not_pp",
+   "value": 26.9,
+   "note": "bestseller rank improved Nov 18->Nov 30 for 59% of on-sale products vs 32% of the rest; 'bought last month' rose for 51% vs 32%"
+  },
+  "co.jp": {
+   "verdict": "confirmed",
+   "metric": "bsr_improved_on_sale_minus_not_pp",
+   "value": 36.0,
+   "note": "bestseller rank improved Nov 18->Nov 30 for 65% of on-sale products vs 29% of the rest; 'bought last month' rose for 0% vs 0%"
+  },
+  "com.au": {
+   "verdict": "confirmed",
+   "metric": "bsr_improved_on_sale_minus_not_pp",
+   "value": 22.9,
+   "note": "bestseller rank improved Nov 18->Nov 30 for 53% of on-sale products vs 30% of the rest; 'bought last month' rose for 51% vs 24%"
+  }
+ },
+ "B7": {
+  "com": {
+   "verdict": "mixed",
+   "metric": "rev_growth_on_sale",
+   "value": 0.009,
+   "note": "median review growth Nov 18->Dec 2: on-sale 0.9% vs not 0.7%"
+  },
+  "ca": {
+   "verdict": "mixed",
+   "metric": "rev_growth_on_sale",
+   "value": 0.0097,
+   "note": "median review growth Nov 18->Dec 2: on-sale 1.0% vs not 0.9%"
+  },
+  "co.uk": {
+   "verdict": "mixed",
+   "metric": "rev_growth_on_sale",
+   "value": 0.0126,
+   "note": "median review growth Nov 18->Dec 2: on-sale 1.3% vs not 1.2%"
+  },
+  "de": {
+   "verdict": "mixed",
+   "metric": "rev_growth_on_sale",
+   "value": 0.0169,
+   "note": "median review growth Nov 18->Dec 2: on-sale 1.7% vs not 1.4%"
+  },
+  "fr": {
+   "verdict": "mixed",
+   "metric": "rev_growth_on_sale",
+   "value": 0.0185,
+   "note": "median review growth Nov 18->Dec 2: on-sale 1.8% vs not 1.7%"
+  },
+  "es": {
+   "verdict": "mixed",
+   "metric": "rev_growth_on_sale",
+   "value": 0.0183,
+   "note": "median review growth Nov 18->Dec 2: on-sale 1.8% vs not 1.8%"
+  },
+  "it": {
+   "verdict": "mixed",
+   "metric": "rev_growth_on_sale",
+   "value": 0.0167,
+   "note": "median review growth Nov 18->Dec 2: on-sale 1.7% vs not 1.5%"
+  },
+  "ie": {
+   "verdict": "mixed",
+   "metric": "rev_growth_on_sale",
+   "value": 0.0122,
+   "note": "median review growth Nov 18->Dec 2: on-sale 1.2% vs not 1.2%"
+  },
+  "pl": {
+   "verdict": "mixed",
+   "metric": "rev_growth_on_sale",
+   "value": 0.0159,
+   "note": "median review growth Nov 18->Dec 2: on-sale 1.6% vs not 1.5%"
+  },
+  "se": {
+   "verdict": "mixed",
+   "metric": "rev_growth_on_sale",
+   "value": 0.0166,
+   "note": "median review growth Nov 18->Dec 2: on-sale 1.7% vs not 1.5%"
+  },
+  "co.jp": {
+   "verdict": "mixed",
+   "metric": "rev_growth_on_sale",
+   "value": 0.0114,
+   "note": "median review growth Nov 18->Dec 2: on-sale 1.1% vs not 1.0%"
+  },
+  "com.au": {
+   "verdict": "mixed",
+   "metric": "rev_growth_on_sale",
+   "value": 0.0091,
+   "note": "median review growth Nov 18->Dec 2: on-sale 0.9% vs not 0.7%"
+  }
+ },
+ "B8": {
+  "com": {
+   "verdict": "mixed",
+   "metric": null,
+   "value": null,
+   "note": "top terms Nov 24-30: laptop (36), shirts (28), zapatos (26), gaming (21), womens (21), xbox (20), queen (19), yeti (15)"
+  },
+  "ca": {
+   "verdict": "mixed",
+   "metric": null,
+   "value": null,
+   "note": "top terms Nov 24-30: leaf (28), vacuum (28), blower (21), watch (21), yeti (21), xbox (21), book (14), rug (14)"
+  },
+  "co.uk": {
+   "verdict": "mixed",
+   "metric": null,
+   "value": null,
+   "note": "top terms Nov 24-30: vacuum (34), meta (24), quest (24), electric (24), toys (23), laptop (23), lego (22), ninja (22)"
+  },
+  "de": {
+   "verdict": "mixed",
+   "metric": null,
+   "value": null,
+   "note": "top terms Nov 24-30: wann (49), herren (22), xiaomi (22), iphone (22), fernseher (21), zahnb\u00fcrste (20), bei (19), amazon (19)"
+  },
+  "fr": {
+   "verdict": "mixed",
+   "metric": null,
+   "value": null,
+   "note": "top terms Nov 24-30: lego (35), xiaomi (35), robot (27), jouet (26), aspirateur (21), quand (21), switch (17), ecran (16)"
+  },
+  "es": {
+   "verdict": "mixed",
+   "metric": null,
+   "value": null,
+   "note": "top terms Nov 24-30: mujer (35), flash (34), que (28), juguetes (27), hombre (24), xiaomi (22), vinilo (21), kindle (21)"
+  },
+  "it": {
+   "verdict": "mixed",
+   "metric": null,
+   "value": null,
+   "note": "top terms Nov 24-30: oggi (53), donna (45), uomo (36), yankee (29), quando (27), zaino (27), candle (22), jeans (18)"
+  },
+  "ie": {
+   "verdict": "mixed",
+   "metric": null,
+   "value": null,
+   "note": "top terms Nov 24-30: iphone (28), christmas (28), watches (28), air (21), fryer (21), headphones (21), laptop (21), make (21)"
+  },
+  "pl": {
+   "verdict": "mixed",
+   "metric": null,
+   "value": null,
+   "note": "top terms Nov 24-30: amazon (42), kindle (35), movie (21), cyber (14), monday (14), vulcan (14), french (14), avenue (14)"
+  },
+  "se": {
+   "verdict": "mixed",
+   "metric": null,
+   "value": null,
+   "note": "top terms Nov 24-30: lego (25), early (23), amazon (21), med (21), vulcan (14), french (14), avenue (14), movie (14)"
+  },
+  "co.jp": {
+   "verdict": "mixed",
+   "metric": null,
+   "value": null,
+   "note": "top terms Nov 24-30: \u30bb\u30fc\u30eb\u3044\u3064\u304b\u3089 (10), \u30d6\u30e9\u30c3\u30af\u30d5\u30e9\u30a4\u30c7\u30fc\u306f\u3044\u3064\u304b\u3089 (7), \u30d6\u30e9\u30c3\u30af\u30d5\u30e9\u30a4\u30c7\u30fc\u30bb\u30fc\u30eb\u5546\u54c1 (7), \u30d5\u30e9\u30a4\u30d1\u30f3 (4), \u52a0\u6e7f\u5668 (4), \u304a\u83d3\u5b50 (3), \u306e\u307c\u308a (2), \u30dc\u30fc\u30c9\u30b2\u30fc\u30e0 (2)"
+  },
+  "com.au": {
+   "verdict": "mixed",
+   "metric": null,
+   "value": null,
+   "note": "top terms Nov 24-30: vacuum (34), lego (33), today (23), xmas (22), books (20), ninja (20), yoto (19), kids (18)"
+  }
+ },
+ "B9": {
+  "com": {
+   "verdict": "confirmed",
+   "metric": "share_limited",
+   "value": 0.656,
+   "note": "66% of 105 tracked deals showed a per-customer limit at some check; median limit 5 units, 24% limited to 2 or fewer"
+  },
+  "ca": {
+   "verdict": "mixed",
+   "metric": "share_limited",
+   "value": 0.476,
+   "note": "48% of 100 tracked deals showed a per-customer limit at some check; median limit 4 units, 40% limited to 2 or fewer"
+  },
+  "co.uk": {
+   "verdict": "confirmed",
+   "metric": "share_limited",
+   "value": 0.533,
+   "note": "53% of 90 tracked deals showed a per-customer limit at some check; median limit 5 units, 12% limited to 2 or fewer"
+  },
+  "de": {
+   "verdict": "confirmed",
+   "metric": "share_limited",
+   "value": 0.69,
+   "note": "69% of 117 tracked deals showed a per-customer limit at some check; median limit 5 units, 10% limited to 2 or fewer"
+  },
+  "fr": {
+   "verdict": "confirmed",
+   "metric": "share_limited",
+   "value": 0.558,
+   "note": "56% of 105 tracked deals showed a per-customer limit at some check; median limit 5 units, 4% limited to 2 or fewer"
+  },
+  "es": {
+   "verdict": "confirmed",
+   "metric": "share_limited",
+   "value": 0.561,
+   "note": "56% of 127 tracked deals showed a per-customer limit at some check; median limit 10 units, 0% limited to 2 or fewer"
+  },
+  "it": {
+   "verdict": "confirmed",
+   "metric": "share_limited",
+   "value": 0.564,
+   "note": "56% of 119 tracked deals showed a per-customer limit at some check; median limit 5 units, 9% limited to 2 or fewer"
+  },
+  "ie": {
+   "verdict": "busted",
+   "metric": "share_limited",
+   "value": 0.242,
+   "note": "24% of 99 tracked deals showed a per-customer limit at some check; median limit 10 units, 25% limited to 2 or fewer"
+  },
+  "pl": {
+   "verdict": "mixed",
+   "metric": "share_limited",
+   "value": 0.294,
+   "note": "29% of 105 tracked deals showed a per-customer limit at some check; median limit 5 units, 7% limited to 2 or fewer"
+  },
+  "se": {
+   "verdict": "busted",
+   "metric": "share_limited",
+   "value": 0.211,
+   "note": "21% of 102 tracked deals showed a per-customer limit at some check; median limit 3 units, 0% limited to 2 or fewer"
+  },
+  "co.jp": {
+   "verdict": "mixed",
+   "metric": "share_limited",
+   "value": 0.467,
+   "note": "47% of 126 tracked deals showed a per-customer limit at some check; median limit 10 units, 24% limited to 2 or fewer"
+  },
+  "com.au": {
+   "verdict": "confirmed",
+   "metric": "share_limited",
+   "value": 0.554,
+   "note": "55% of 118 tracked deals showed a per-customer limit at some check; median limit 5 units, 10% limited to 2 or fewer"
+  }
+ },
+ "B10": {
+  "com": {
+   "verdict": "busted",
+   "metric": "top5_third_party_share",
+   "value": 0.069,
+   "note": "65 distinct sellers on tracked deals; Amazon itself 57%; top 5 third parties 7%: Medicube & Aprilskin 2%, Roborock Technology Co. Ltd 2%, GS Electronics (We Record Serial Number) 1%, MBM Sales 1%, Emma's Market (Made in USA) 1%"
+  },
+  "ca": {
+   "verdict": "busted",
+   "metric": "top5_third_party_share",
+   "value": 0.089,
+   "note": "24 distinct sellers on tracked deals; Amazon itself 80%; top 5 third parties 9%: Roborock Technology Co. Ltd 2%, Govee CA 2%, Flyer Price 2%, Canada Exclusive 1%, Stephensons Electronics 1%"
+  },
+  "co.uk": {
+   "verdict": "busted",
+   "metric": "top5_third_party_share",
+   "value": 0.056,
+   "note": "24 distinct sellers on tracked deals; Amazon itself 78%; top 5 third parties 6%: Medicube Official 2%, WEEFUN 3D Official 1%, SHOKZ Store 1%, Wholesale Ways 1%, 3Doodler UK Official 1%"
+  },
+  "de": {
+   "verdict": "busted",
+   "metric": "top5_third_party_share",
+   "value": 0.132,
+   "note": "55 distinct sellers on tracked deals; Amazon itself 53%; top 5 third parties 13%: Roborock Official EU 10%, EDV-Service Stadlauer 1%, mw-store 1%, Ultimea GmbH 1%, FRITZ! 1%"
+  },
+  "fr": {
+   "verdict": "busted",
+   "metric": "top5_third_party_share",
+   "value": 0.135,
+   "note": "54 distinct sellers on tracked deals; Amazon itself 53%; top 5 third parties 13%: XGIMI Official Store 4%, Roborock Official EU 4%, Tineco 2%, SHOKZ Store 1%, HATOSHI-EU 1%"
+  },
+  "es": {
+   "verdict": "busted",
+   "metric": "top5_third_party_share",
+   "value": 0.083,
+   "note": "38 distinct sellers on tracked deals; Amazon itself 68%; top 5 third parties 8%: Medicube Official 2%, BSQ Technology EU 2%, ARKOCHIC 2%, HUIZHENG TECO 2%, Roborock Official EU 2%"
+  },
+  "it": {
+   "verdict": "busted",
+   "metric": "top5_third_party_share",
+   "value": 0.115,
+   "note": "39 distinct sellers on tracked deals; Amazon itself 67%; top 5 third parties 12%: Roborock Official EU 5%, Tineco 4%, TECKMARKET 1%, 3 Steine 1%, SGMY-EU 1%"
+  },
+  "ie": {
+   "verdict": "busted",
+   "metric": "top5_third_party_share",
+   "value": 0.111,
+   "note": "20 distinct sellers on tracked deals; Amazon itself 78%; top 5 third parties 11%: AnkerDirect 3%, XGIMI Official Store 3%, BLUETTI EU 3%, imoo Kid Tech 2%, One Retail Group 2%"
+  },
+  "pl": {
+   "verdict": "busted",
+   "metric": "top5_third_party_share",
+   "value": 0.12,
+   "note": "41 distinct sellers on tracked deals; Amazon itself 55%; top 5 third parties 12%: XGIMI Official Store 3%, GL.iNet Technologie 3%, Linkplay Technology Inc. 3%, Cudy Official 2%, AnkerDirect 2%"
+  },
+  "se": {
+   "verdict": "busted",
+   "metric": "top5_third_party_share",
+   "value": 0.169,
+   "note": "43 distinct sellers on tracked deals; Amazon itself 51%; top 5 third parties 17%: VerkCom 10%, AnkerDirect 2%, JE EU Store 2%, Daisy Toys Company Limited 2%, Yadark 2%"
+  },
+  "co.jp": {
+   "verdict": "busted",
+   "metric": "top5_third_party_share",
+   "value": 0.071,
+   "note": "52 distinct sellers on tracked deals; Amazon itself 63%; top 5 third parties 7%: HongFD 2%, Jackery Japan 1%, [\u516c\u5f0f]\u3010BOTANIST/SALONIA/YOLU \u30e1\u30fc\u30ab\u30fc\u30aa\u30d5\u30a3\u30b7\u30e3\u30eb\u30b5\u30a4\u30c8\u3011\u30a2\u30f3\u30c9\u30cf\u30d3\u30c3\u30c8 1%, Insta360 \u516c\u5f0f\u30b9\u30c8\u30a2 1%, HAGOOGI-LGH 1%"
+  },
+  "com.au": {
+   "verdict": "busted",
+   "metric": "top5_third_party_share",
+   "value": 0.147,
+   "note": "42 distinct sellers on tracked deals; Amazon itself 62%; top 5 third parties 15%: ECOVACS Robotics 5%, XGIMI Official Store 3%, Dreame Official AU 3%, Roborock AU Direct 2%, Roborock AU Official 1%"
+  }
+ },
+ "B11": {
+  "com": {
+   "verdict": "mixed",
+   "metric": "on_sale_last_day",
+   "value": 0.174,
+   "note": "as of 2026-12-02: 17% still >=5% below pre-event, 24% >=2% above; to be re-run on the Dec 15 export"
+  },
+  "ca": {
+   "verdict": "mixed",
+   "metric": "on_sale_last_day",
+   "value": 0.185,
+   "note": "as of 2026-12-02: 19% still >=5% below pre-event, 27% >=2% above; to be re-run on the Dec 15 export"
+  },
+  "co.uk": {
+   "verdict": "mixed",
+   "metric": "on_sale_last_day",
+   "value": 0.15,
+   "note": "as of 2026-12-02: 15% still >=5% below pre-event, 32% >=2% above; to be re-run on the Dec 15 export"
+  },
+  "de": {
+   "verdict": "mixed",
+   "metric": "on_sale_last_day",
+   "value": 0.136,
+   "note": "as of 2026-12-02: 14% still >=5% below pre-event, 37% >=2% above; to be re-run on the Dec 15 export"
+  },
+  "fr": {
+   "verdict": "mixed",
+   "metric": "on_sale_last_day",
+   "value": 0.128,
+   "note": "as of 2026-12-02: 13% still >=5% below pre-event, 31% >=2% above; to be re-run on the Dec 15 export"
+  },
+  "es": {
+   "verdict": "mixed",
+   "metric": "on_sale_last_day",
+   "value": 0.143,
+   "note": "as of 2026-12-02: 14% still >=5% below pre-event, 29% >=2% above; to be re-run on the Dec 15 export"
+  },
+  "it": {
+   "verdict": "mixed",
+   "metric": "on_sale_last_day",
+   "value": 0.138,
+   "note": "as of 2026-12-02: 14% still >=5% below pre-event, 31% >=2% above; to be re-run on the Dec 15 export"
+  },
+  "ie": {
+   "verdict": "mixed",
+   "metric": "on_sale_last_day",
+   "value": 0.113,
+   "note": "as of 2026-12-02: 11% still >=5% below pre-event, 31% >=2% above; to be re-run on the Dec 15 export"
+  },
+  "pl": {
+   "verdict": "mixed",
+   "metric": "on_sale_last_day",
+   "value": 0.134,
+   "note": "as of 2026-12-02: 13% still >=5% below pre-event, 30% >=2% above; to be re-run on the Dec 15 export"
+  },
+  "se": {
+   "verdict": "mixed",
+   "metric": "on_sale_last_day",
+   "value": 0.108,
+   "note": "as of 2026-12-02: 11% still >=5% below pre-event, 32% >=2% above; to be re-run on the Dec 15 export"
+  },
+  "co.jp": {
+   "verdict": "mixed",
+   "metric": "on_sale_last_day",
+   "value": 0.571,
+   "note": "as of 2026-12-02: 57% still >=5% below pre-event, 8% >=2% above; to be re-run on the Dec 15 export"
+  },
+  "com.au": {
+   "verdict": "mixed",
+   "metric": "on_sale_last_day",
+   "value": 0.197,
+   "note": "as of 2026-12-02: 20% still >=5% below pre-event, 27% >=2% above; to be re-run on the Dec 15 export"
+  }
+ }
+}
