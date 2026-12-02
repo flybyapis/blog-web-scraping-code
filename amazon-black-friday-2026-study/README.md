@@ -41,6 +41,7 @@ FlyByAPIs Amazon API as an anonymous visitor (no account, no Prime, no personali
 **Links**
 - Study: [Are Black Friday Deals Real? We Tracked 48,000 Amazon Products in 12 Countries (2026)](https://flybyapis.com/research/are-black-friday-deals-real/)
 - Dataset on Kaggle: [flybyapis/amazon-black-friday-2026-prices](https://www.kaggle.com/datasets/flybyapis/amazon-black-friday-2026-prices)
+- Mirror on Hugging Face: [flybyapis/amazon-black-friday-2026-prices](https://huggingface.co/datasets/flybyapis/amazon-black-friday-2026-prices)
 - Collected with: [FlyByAPIs Amazon Product Data API](https://flybyapis.com/apis/amazon-scraper/)
 
 **Version 1** (2026-12-02): data through 2026-12-02. **Version 2** planned mid-December with the full window to Dec 15.
