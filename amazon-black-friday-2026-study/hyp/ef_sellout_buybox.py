@@ -29,9 +29,11 @@ for m, r in oos.iterrows():
 fig, ax = plt.subplots(figsize=(10, 5.5)); tt = oos.sort_values("ever_unavail")
 ax.barh([MKT_LABEL[m] for m in tt.index], tt.ever_unavail * 100, color=C["blue"], height=0.6)
 for i, v in enumerate(tt.ever_unavail): ax.text(v * 100 + 0.3, i, f"{v:.0%}", va="center", fontsize=8)
-ax.set_xlabel("% of tracked deal products that were unavailable at any 2-hourly check, Nov 20 - Dec 1"); ax.grid(axis="y", visible=False)
-fig.suptitle("Did the deals sell out?", fontweight="bold", x=0.01, ha="left")
-save(fig, "h22_sellout", "50 deals per market re-checked every 2 hours (product page + stock probe).")
+ax.set_xlabel("% of the deals we checked that were ever out of stock, Nov 20 to Dec 1"); ax.grid(axis="y", visible=False)
+ax.xaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: f"{v:.0f}%"))
+fig.suptitle("Did the deals sell out? Rarely", fontweight="bold", x=0.01, ha="left")
+ax.set_title("Share of deals that showed as unavailable at least once", loc="left", fontsize=9, fontweight="normal", color=C["text2"])
+save(fig, "h22_sellout", "50 deals per store checked every 2 hours.")
 
 # H26 buy box: Amazon as seller, pre vs BF vs post
 bb = con.execute("""

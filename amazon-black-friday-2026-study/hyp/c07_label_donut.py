@@ -9,13 +9,13 @@ n = LIST + OWN
 fig, ax = plt.subplots(figsize=(10, 5.6))
 ax.pie([LIST, OWN], colors=[C["orange"], C["grey"]], startangle=90, counterclock=False,
        wedgeprops=dict(width=0.36, edgecolor="white", linewidth=2), center=(-0.55, 0))
-ax.text(-0.55, 0.1, f"{int(100 * LIST / n + 0.5)} %", ha="center", va="center", fontsize=30, fontweight="bold")
+ax.text(-0.55, 0.1, f"{int(100 * LIST / n + 0.5)}%", ha="center", va="center", fontsize=30, fontweight="bold")
 ax.text(-0.55, -0.2, "manufacturer list price", ha="center", va="center", fontsize=11, color=C["text2"])
 for i, (v, lab, sub, c) in enumerate([(LIST, "list price", '"RRP", "List Price", "Precio recomendado"', C["orange"]),
                                       (OWN, "Amazon's own recent price", '"Was", "Typical price", "Precio mediano"', C["grey"])]):
     y = 0.35 - i * 0.62
     ax.add_patch(matplotlib.patches.Rectangle((0.75, y - 0.08), 0.16, 0.16, color=c))
-    ax.text(1.0, y, f"{int(100 * v / n + 0.5)} %", va="center", fontsize=15, fontweight="bold")
+    ax.text(1.0, y, f"{int(100 * v / n + 0.5)}%", va="center", fontsize=15, fontweight="bold")
     ax.text(1.42, y + 0.04, lab, va="bottom", fontsize=12)
     ax.text(1.42, y - 0.02, f"{v} pages: {sub}", va="top", fontsize=9, color=C["text2"])
 ax.set_xlim(-1.65, 3.2); ax.set_ylim(-1.1, 1.1); ax.set_aspect("equal"); ax.axis("off")

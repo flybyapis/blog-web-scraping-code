@@ -39,14 +39,14 @@ fig, ax = plt.subplots(figsize=(11, 6)); left = np.zeros(len(tt))
 cols = [SEQ[6], SEQ[4], SEQ[3], SEQ[1], "#d9d9d9"]
 for lab, c in zip(labels, cols):
     v = tt[f"b_{lab}"].values * 100
-    ax.barh([MKT_LABEL[m] for m in tt.index], v, left=left, color=c, label=lab, height=0.7, edgecolor="white", linewidth=1.5)
+    ax.barh([MKT_LABEL[m] for m in tt.index], v, left=left, color=c, label={"<=1 day": "1 day or less", ">14 days": "more than 14 days"}.get(lab, lab), height=0.7, edgecolor="white", linewidth=1.5)
     for i, (l, x) in enumerate(zip(left, v)):
         if x >= 5: ax.text(l + x / 2, i, f"{x:.0f}", ha="center", va="center", fontsize=8, color="white" if lab in labels[:2] else C["text"])
     left += v
-ax.set_xlim(0, 100); ax.set_xlabel("% of deals listed on Black Friday"); ax.grid(axis="y", visible=False)
-ax.legend(ncol=5, loc="upper center", bbox_to_anchor=(0.5, -0.1), fontsize=8, title="Planned deal duration (Amazon's own start/end times)")
-fig.suptitle("'Hurry, ends today'? How long Black Friday deals were scheduled to run", fontweight="bold", x=0.01, ha="left")
-save(fig, "h04_deal_duration", "Deals page top ~500 (two sorts), swept every 3 hours; deals listed at any sweep on Nov 27.")
+ax.set_xlim(0, 100); ax.set_xlabel("% of the deals shown on Black Friday"); ax.grid(axis="y", visible=False)
+ax.legend(ncol=5, loc="upper center", bbox_to_anchor=(0.5, -0.1), fontsize=8, title="How long the deal was planned to run (from Amazon's own start and end times)")
+fig.suptitle("'Ends today'? Most Black Friday deals were planned to run for a week or more", fontweight="bold", x=0.01, ha="left")
+save(fig, "h04_deal_duration", "Deals on Amazon's Deals page on Nov 27 (top ~500, checked every 3 hours).")
 # deal churn: new deal ids per day
 churn = con.execute("""
 WITH f AS (SELECT marketplace m, deal_id, min(ts_utc)::DATE d0 FROM deal GROUP BY 1,2)

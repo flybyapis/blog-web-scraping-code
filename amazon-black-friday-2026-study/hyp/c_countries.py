@@ -46,13 +46,13 @@ fig, axes = plt.subplots(1, 2, figsize=(12, 6), sharey=True)
 y = np.arange(len(tt))
 axes[0].barh(y, tt.cut5_bf * 100, color=C["blue"], height=0.6)
 for i, v in enumerate(tt.cut5_bf): axes[0].text(v * 100 + 0.5, i, f"{v:.0%}", va="center", fontsize=8)
-axes[0].set_yticks(y); axes[0].set_yticklabels([MKT_LABEL[m] for m in tt.index]); axes[0].set_title("% of panel >=5% below its own pre-event median", loc="left", fontsize=10)
+axes[0].set_yticks(y); axes[0].set_yticklabels([MKT_LABEL[m] for m in tt.index]); axes[0].set_title("How many products were on sale\n(% at least 5% below their usual price)", loc="left", fontsize=10)
 axes[1].barh(y, tt.medcut_bf * 100, color=C["aqua"], height=0.6)
 for i, v in enumerate(tt.medcut_bf): axes[1].text(v * 100 + 0.3, i, f"{v:.0%}", va="center", fontsize=8)
-axes[1].set_title("median real cut, among products on sale", loc="left", fontsize=10)
+axes[1].set_title("How big the typical real cut was\n(among products on sale)", loc="left", fontsize=10)
 for ax in axes: ax.grid(axis="y", visible=False)
-fig.suptitle("Black Friday league table (Nov 27, 06:00 UTC)", fontweight="bold", x=0.01, ha="left")
-save(fig, "h11_league_table", "Panel per market: 2,000-5,000 products frozen Nov 4 (bestsellers, early deals, long tail, flagship) + up to 500 late-added deals.")
+fig.suptitle("Black Friday by country: the US had the most products on sale, Ireland the fewest", fontweight="bold", x=0.01, ha="left")
+save(fig, "h11_league_table", "Black Friday morning, Nov 27. Usual price = the product's typical price over Nov 5 to 18 (Japan: Nov 13 to 26). 2,000 to 5,000 products per store.")
 
 # ---- H15/H16 flagship cross-country (USD) ----
 fl = con.execute("""

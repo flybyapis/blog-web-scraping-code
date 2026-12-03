@@ -22,9 +22,9 @@ fig, ax = plt.subplots(figsize=(10, 6.4))
 ax.barh(y + h / 2, b, h, color=C["blue"], label="Nov 1 to 18")
 ax.barh(y - h / 2, d, h, color=C["grey"], label="Nov 19 to 30 (Amazon sale in Europe and North America)")
 for yi, v in zip(y, b):
-    ax.text(v + 0.4, yi + h / 2, f"{round(v)} %", va="center", fontsize=9.5, fontweight="bold", color=C["text"])
+    ax.text(v + 0.4, yi + h / 2, f"{round(v)}%", va="center", fontsize=9.5, fontweight="bold", color=C["text"])
 ax.set_yticks(y); ax.set_yticklabels([MKT_LABEL[m] for m in stores], fontsize=10.5)
-ax.set_xlim(0, 30); ax.set_xticks([0, 10, 20, 30]); ax.set_xticklabels(["0", "10", "20", "30 %"])
+ax.set_xlim(0, 30); ax.set_xticks([0, 10, 20, 30]); ax.set_xticklabels(["0", "10", "20", "30%"])
 ax.grid(axis="y", visible=False); ax.legend(loc="lower right", fontsize=9.5)
 fig.suptitle('"When does Black Friday start?": share of Amazon search suggestions asking when', fontweight="bold", x=0.01, ha="left")
 save(fig, "c08_search_when", 'Every day we typed "black friday a" to "black friday z" (and a few other prefixes) into each store\'s search box. '

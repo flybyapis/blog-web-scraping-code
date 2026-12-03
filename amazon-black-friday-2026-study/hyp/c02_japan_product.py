@@ -14,9 +14,9 @@ ax.plot(df.index, df.p, color=C["blue"], lw=2.8, drawstyle="steps-post", label="
 for d in ("2026-11-13", "2026-11-27"):
     ax.axvline(pd.Timestamp(d), color=C["text"], lw=1, ls="--")
 y = 2650
-ax.text(pd.Timestamp("2026-11-05"), y, "Nov 5 to 12\n¥999, crossed out ¥2,300\n\"57 % off\"", fontsize=9.5, va="top", fontweight="bold")
+ax.text(pd.Timestamp("2026-11-05"), y, "Nov 5 to 12\n¥999, crossed out ¥2,300\n\"57% off\"", fontsize=9.5, va="top", fontweight="bold")
 ax.text(pd.Timestamp("2026-11-14"), y, "Nov 13 to 26\n¥2,300\nno crossed-out price", fontsize=9.5, va="top", fontweight="bold")
-ax.text(pd.Timestamp("2026-11-27") + pd.Timedelta(hours=8), y, "From Black Friday\n¥989, crossed out ¥2,300\n\"57 % off\" again", fontsize=9.5, va="top", fontweight="bold")
+ax.text(pd.Timestamp("2026-11-27") + pd.Timedelta(hours=8), y, "From Black Friday\n¥989, crossed out ¥2,300\n\"57% off\" again", fontsize=9.5, va="top", fontweight="bold")
 ax.set_ylim(0, 2750)
 ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: f"¥{v:,.0f}"))
 ax.xaxis.set_major_locator(matplotlib.dates.DayLocator(bymonthday=[5, 13, 20, 27]))

@@ -57,7 +57,7 @@ Prices are in the store's currency (`currency`), tax-inclusive as displayed (US 
 |---|---|---|
 | `prices_daily` | 2,125,882 | product-page observations: `J1` = daily 06:00 UTC snapshot (and 18:00 UTC Nov 26–Dec 1), `J3` = 2-hourly intraday on Nov 10/27/30 (100 products per store), `J4` = 2-hourly deal re-checks (50 deals per store, Nov 20–Dec 1) |
 | `panel` | 48,000 | the tracked products with stratum, hub category, price band, cross-store match group |
-| `deals` | 1,749,401 | deals-page sweeps every 3 h, top ~500 in two sorts (`default`, `min50` = at least 50 % badge) plus category pages |
+| `deals` | 1,749,401 | deals-page sweeps every 3 h, top ~500 in two sorts (`default`, `min50` = at least 50% badge) plus category pages |
 | `stock_checks` | 86,084 | cart stock probe for the J4 deals: quantity available, per-customer limit, seller |
 | `sellers` | 15,311 | seller profiles of buy-box holders (business country where captured) |
 | `autocomplete` | 78,983 | daily search-box suggestions for "black friday a…z" per store |
@@ -94,7 +94,7 @@ One row per deal per sweep. `deal_start_time` / `deal_end_time` are Amazon's own
 - amazon.com.au: no reference price. amazon.pl / .se: reference price on fewer than half the products (Amazon shows its 30-day low there).
 - Seller country missing for .ca, .fr, .co.jp, .com.au.
 - German long tail is 74 products; device counts 47–350 per store.
-- amazon.co.jp: on Nov 13 running discounts were switched off on 47 % of the panel (price rose to the list price) and switched back on at 00:00 JST Nov 27.
+- amazon.co.jp: on Nov 13 running discounts were switched off on 47% of the panel (price rose to the list price) and switched back on at 00:00 JST Nov 27.
 - Prices are one anonymous view per day; Prime, logged-in or regional variations are not observed. Sales volumes are not observable.
 
 ## Suggested baseline

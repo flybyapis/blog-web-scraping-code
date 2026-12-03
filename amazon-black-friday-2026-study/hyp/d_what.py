@@ -55,9 +55,10 @@ for i in range(len(hm)):
     for j in range(len(MKTS)):
         v = hm.values[i, j]
         if not np.isnan(v): ax.text(j, i, f"{v*100:.0f}", ha="center", va="center", fontsize=8, color="white" if v > 0.45 else C["text"])
-fig.colorbar(im, ax=ax, shrink=0.6, label="% of category panel >=5% below pre-event median")
-fig.suptitle("Which categories actually went on sale on Black Friday", fontweight="bold", x=0.01, ha="left")
-save(fig, "h19_category_heatmap", "Category = Amazon Black Friday hub category the product was sampled from (bestsellers, early deals, long tail).")
+fig.colorbar(im, ax=ax, shrink=0.6, label="% on sale (at least 5% below usual price)")
+fig.suptitle("Black Friday was not just electronics: every category went on sale", fontweight="bold", x=0.01, ha="left")
+ax.set_title("Each square: % of the products we tracked in that category and store that were on sale on Black Friday. Darker = more on sale.", loc="left", fontsize=9, fontweight="normal", color=C["text2"])
+save(fig, "h19_category_heatmap", "Categories are Amazon's own Black Friday categories. Usual price = the product's typical price over Nov 5 to 18.")
 # H20 price bands
 pb = bf.groupby(["m", "band"]).agg(n=("asin", "size"), on_sale=("on_sale", "mean"), medcut=("cut", lambda x: x[x >= 0.05].median())).reset_index()
 order = ["<25", "25-100", "100-500", ">500"]

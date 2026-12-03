@@ -22,11 +22,11 @@ for k, c, lab, tc in [("cheaper", C["blue"], "cheaper on Black Friday", "white")
     v = ed[k].values * 100
     ax.barh(y, v, left=left, color=c, height=0.66, label=lab)
     for yi, (l, w) in enumerate(zip(left, v)):
-        if w >= 6: ax.text(l + w / 2, yi, f"{round(w)} %", ha="center", va="center", color=tc, fontsize=10, fontweight="bold")
+        if w >= 6: ax.text(l + w / 2, yi, f"{round(w)}%", ha="center", va="center", color=tc, fontsize=10, fontweight="bold")
     left += v
 ax.set_yticks(y); ax.set_yticklabels([MKT_LABEL[m] for m in ed.index], fontsize=10.5)
-ax.set_xlim(0, 100); ax.set_xticks([0, 25, 50, 75, 100]); ax.set_xticklabels(["0", "25", "50", "75", "100 %"])
+ax.set_xlim(0, 100); ax.set_xticks([0, 25, 50, 75, 100]); ax.set_xticklabels(["0", "25", "50", "75", "100%"])
 ax.grid(axis="y", visible=False); ax.set_axisbelow(True)
 ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.07), ncol=3, fontsize=9.5)
 fig.suptitle("Products on a deal in early November: was Black Friday cheaper?", fontweight="bold", x=0.01, ha="left")
-save(fig, "c04_early_deals", "Products on a deal on Nov 1 to 4: Black Friday price vs their early-November price. Same = within 2 %.")
+save(fig, "c04_early_deals", "Products on a deal on Nov 1 to 4: Black Friday price vs their early-November price. Same = within 2%.")

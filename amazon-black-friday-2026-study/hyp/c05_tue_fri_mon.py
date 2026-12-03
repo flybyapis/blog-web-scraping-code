@@ -17,11 +17,11 @@ for yi, (m, r) in enumerate(df.iterrows()):
 for k, c, lab, mk in [("tue", C["grey"], "Tuesday Nov 24", "o"), ("bf", C["blue"], "Black Friday", "o"), ("cm", C["orange"], "Cyber Monday", "D")]:
     ax.scatter(df[k], y, s=70 if mk == "o" else 45, color=c, label=lab, zorder=3, edgecolor="white", linewidth=0.8, marker=mk)
 for yi, (m, r) in enumerate(df.iterrows()):
-    ax.text(max(r) + 2, yi, f"{round(r.bf)} %", va="center", fontsize=9.5, color=C["blue"], fontweight="bold")
+    ax.text(max(r) + 2, yi, f"{round(r.bf)}%", va="center", fontsize=9.5, color=C["blue"], fontweight="bold")
 ax.annotate("Japan's sale started\non Black Friday", xy=(df.loc["co.jp", "tue"], list(df.index).index("co.jp")), xytext=(8, list(df.index).index("co.jp") + 1.6),
             fontsize=9, color=C["text2"], arrowprops=dict(arrowstyle="->", color=C["text2"], lw=0.8))
 ax.set_yticks(y); ax.set_yticklabels([MKT_LABEL[m] for m in df.index], fontsize=10.5)
-ax.set_xlim(0, 75); ax.set_xlabel("% of products on sale (at least 5 % below their price before the sale)")
+ax.set_xlim(0, 75); ax.set_xlabel("% of products on sale (at least 5% below their price before the sale)")
 ax.grid(axis="y", visible=False)
 ax.legend(loc="lower right", fontsize=9.5)
 fig.suptitle("Tuesday, Black Friday, Cyber Monday: the same share of products on sale", fontweight="bold", x=0.01, ha="left")

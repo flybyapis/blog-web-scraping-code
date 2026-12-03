@@ -101,13 +101,15 @@ for m, r in T.iterrows():
             f"rank vs real cut rho={r.rho_real:+.2f}, rank vs badge rho={r.rho_badge:+.2f}; median real cut top 50: {r.real_top50:.0%} vs rank 201+: {r.real_201:.0%}; badge top 50 {r.badge_top50:.0%} vs 201+ {r.badge_201:.0%}")
 tt = T.sort_values("badge_med")
 fig, ax = plt.subplots(figsize=(10, 6)); y = np.arange(len(tt)); h = 0.38
-ax.barh(y + h / 2, tt.badge_med * 100, height=h, color=C["orange"], label="Badge on the deals page")
-ax.barh(y - h / 2, tt.real_med * 100, height=h, color=C["blue"], label="Real cut vs own Nov 5-18 median")
+ax.barh(y + h / 2, tt.badge_med * 100, height=h, color=C["orange"], label="the badge (what the Deals page said)")
+ax.barh(y - h / 2, tt.real_med * 100, height=h, color=C["blue"], label="the real saving (vs the product's usual price)")
 for i, (a, b) in enumerate(zip(tt.badge_med, tt.real_med)):
     ax.text(a * 100 + 0.5, i + h / 2, f"{a:.0%}", va="center", fontsize=8); ax.text(b * 100 + 0.5, i - h / 2, f"{b:.0%}", va="center", fontsize=8)
-ax.set_yticks(y); ax.set_yticklabels([MKT_LABEL[m] for m in tt.index]); ax.set_xlabel("median, %"); ax.grid(axis="y", visible=False); ax.legend(loc="lower right", fontsize=8)
-fig.suptitle("Amazon's curated 'Deals' on Black Friday: the badge vs the real cut", fontweight="bold", x=0.01, ha="left")
-save(fig, "b03_deals_badge_vs_real", "Deals page (default sort), Nov 27, products that are also in the daily panel.")
+ax.set_yticks(y); ax.set_yticklabels([MKT_LABEL[m] for m in tt.index]); ax.set_xlabel("typical discount on Black Friday"); ax.grid(axis="y", visible=False); ax.legend(loc="lower right", fontsize=8)
+ax.xaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: f"{v:.0f}%"))
+fig.suptitle("Amazon's Deals page: big badges, much smaller real savings in most stores", fontweight="bold", x=0.01, ha="left")
+ax.set_title("Products on Amazon's Black Friday Deals page on Nov 27. Orange: the badge. Blue: what you really saved.", loc="left", fontsize=9, fontweight="normal", color=C["text2"])
+save(fig, "b03_deals_badge_vs_real", "Usual price = the product's typical price over Nov 5 to 18. Only deals we were also tracking every day (83 to 150 per store).")
 
 # ---------------------------------------------------------------- B5 sponsored share
 sp = con.execute("""SELECT marketplace m, ts_utc::DATE d, avg((is_sponsored = true)::INT) sponsored, count(*) n FROM listing GROUP BY 1,2 ORDER BY 1,2""").df(); fix_d(sp)
@@ -177,9 +179,10 @@ for m, r in lim.iterrows():
 fig, ax = plt.subplots(figsize=(10, 5.5)); tt = lim.sort_values("share_limited")
 ax.barh([MKT_LABEL[m] for m in tt.index], tt.share_limited * 100, color=C["blue"], height=0.6)
 for i, v in enumerate(tt.share_limited): ax.text(v * 100 + 0.3, i, f"{v:.0%}", va="center", fontsize=8)
-ax.set_xlabel("% of tracked deals with a 'max N per customer' limit"); ax.grid(axis="y", visible=False)
-fig.suptitle("Scarcity by rule: purchase limits on Black Friday deals", fontweight="bold", x=0.01, ha="left")
-save(fig, "b09_purchase_limits", "50 deals per store re-checked every 2 h, Nov 20 - Dec 1; limit read from the cart quantity probe.")
+ax.set_xlabel("% of the deals we checked with a \"max per customer\" limit"); ax.grid(axis="y", visible=False)
+fig.suptitle("Many Black Friday deals limited how many you could buy", fontweight="bold", x=0.01, ha="left")
+ax.set_title("Share of deals that showed a per-customer limit (typically 5 units)", loc="left", fontsize=9, fontweight="normal", color=C["text2"])
+save(fig, "b09_purchase_limits", "50 deals per store checked every 2 hours, Nov 20 to Dec 1.")
 
 # ---------------------------------------------------------------- B10 seller concentration on deals
 sc = con.execute("""

@@ -23,7 +23,7 @@ for m, asin, cur, slug, (es, ee), badge, real in CASES:
     ax.axhline(usual, color=C["text2"], lw=1, ls=":")
     ax.text(pd.Timestamp("2026-11-01"), usual * 1.015, f"usual price (Nov 5 to 18 median): {cur}{usual:,.2f}", fontsize=8.5, color=C["text2"], va="bottom")
     ax.axvline(pd.Timestamp(BF_DAY), color=C["text"], lw=1, ls="--")
-    ax.annotate(f"Black Friday: {cur}{bf.p:,.2f}\nBadge: {badge} % off {cur}{bf.op:,.2f}\nReal: {real} % off its usual price",
+    ax.annotate(f"Black Friday: {cur}{bf.p:,.2f}\nBadge: {badge}% off {cur}{bf.op:,.2f}\nReal: {real}% off its usual price",
                 xy=(pd.Timestamp(BF_DAY), bf.p), xytext=(pd.Timestamp("2026-11-19") + pd.Timedelta(hours=6), df.op.max() * 0.06),
                 fontsize=10, fontweight="bold", color=C["text"], bbox=dict(fc="white", ec="none", alpha=0.92, pad=3), arrowprops=dict(arrowstyle="->", color=C["text2"], lw=1))
     ax.set_ylim(0, df.op.max() * 1.35)
@@ -31,7 +31,7 @@ for m, asin, cur, slug, (es, ee), badge, real in CASES:
     ax.xaxis.set_major_locator(matplotlib.dates.DayLocator(bymonthday=[1, 8, 15, 22, 27]))
     ax.xaxis.set_major_formatter(matplotlib.dates.DateFormatter("%b %d"))
     ax.legend(loc="upper left", fontsize=9)
-    fig.suptitle(f"A {badge} % badge for a {real} % saving", fontweight="bold", x=0.01, ha="left")
+    fig.suptitle(f"A {badge}% badge for a {real}% saving", fontweight="bold", x=0.01, ha="left")
     ax.set_title(f"One product on amazon.{m} (ASIN {asin}), daily price at 06:00 UTC", loc="left", fontsize=9.5, fontweight="normal", color=C["text2"])
     cap = ("Daily reading at 06:00 UTC = 10 pm the evening before in California, so the sale shows from Nov 20. Gaps = no reading." if m == "com"
            else "Gaps = days with no reading. The badge compares with the crossed-out price, not with the usual price.")

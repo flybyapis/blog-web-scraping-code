@@ -15,13 +15,18 @@ daily = fix_d(con.execute("""SELECT m, d, median(r) idx, avg((r<=0.95)::INT) cut
 for m in MKTS:
     g = daily[daily.m == m]; x = pd.to_datetime(g.d); s, e = EVENT[m]
     fig, (a1, a2) = plt.subplots(2, 1, figsize=(10, 7), sharex=True, gridspec_kw={"height_ratios": [1.1, 1]})
-    a1.fill_between(x, g.q25 * 100, g.q75 * 100, color=C["blue"], alpha=0.12, lw=0); a1.plot(x, g.idx * 100, color=C["blue"], lw=2.5)
+    a1.plot(x, g.idx * 100, color=C["blue"], lw=2.5)
+    a1.axhline(100, color=C["text2"], lw=0.8, ls=":")
     for ax in (a1, a2):
         ax.axvspan(pd.Timestamp(s) - pd.Timedelta(hours=12), pd.Timestamp(e) + pd.Timedelta(hours=12), color=C["grey"], alpha=0.25, lw=0)
         ax.axvline(pd.Timestamp(BF_DAY), color=C["orange"], lw=1.4, ls="--")
-    a1.set_ylim(80, 104); a1.set_ylabel("median price index (pre-event = 100)"); a1.set_title(f"{MKT_LABEL[m]}: the price step", loc="left")
-    a2.plot(x, g.cut5 * 100, color=C["blue"], lw=2.5, label="on sale (>=5% below own pre-event price)"); a2.plot(x, g.up2 * 100, color=C["red"], lw=2, label="dearer (>=2% above)")
-    a2.set_ylim(0, 70); a2.set_ylabel("% of panel"); a2.legend(loc="upper left", fontsize=8); dates(a2)
+    a1.set_ylim(80, 104); a1.set_ylabel("typical price\n(100 = its usual price)")
+    a1.text(pd.Timestamp(s), 102, "  Amazon's sale", fontsize=8, color=C["text2"], va="center")
+    fig.suptitle(f"{MKT_LABEL[m]}: prices dropped when Amazon's sale started and went back up when it ended", fontweight="bold", x=0.01, ha="left")
+    a1.set_title("Top: the typical price of the products we tracked, compared with their usual price. 95 = 5% cheaper than usual.", loc="left", fontsize=8.5, fontweight="normal", color=C["text2"])
+    a2.plot(x, g.cut5 * 100, color=C["blue"], lw=2.5, label="on sale (at least 5% below its usual price)"); a2.plot(x, g.up2 * 100, color=C["red"], lw=2, label="more expensive (at least 2% above its usual price)")
+    a2.set_ylim(0, 70); a2.set_ylabel("% of the products we tracked"); a2.legend(loc="upper left", fontsize=8); dates(a2)
+    a2.set_title("Bottom: share of products on sale and share more expensive, each day", loc="left", fontsize=8.5, fontweight="normal", color=C["text2"])
     a2.text(pd.Timestamp(BF_DAY) + pd.Timedelta(hours=6), 66, "Black Friday", fontsize=8, color=C["orange"])
     save_c(fig, "step", m)
 
@@ -37,22 +42,31 @@ for m in MKTS:
         if g.empty: continue
         first = g.sort_values("local").groupby("asin").p.first(); gg = g.join(first.rename("p0"), on="asin"); gg["diff"] = abs(gg.p / gg.p0 - 1) > 0.005
         s = gg.groupby("lh2")["diff"].mean(); ax.plot(s.index, s.values * 100, color=c, lw=2.5, marker="o", ms=4, label=lab)
-    ax.set_ylim(0, 70); ax.set_xticks(range(0, 24, 2)); ax.set_xlabel("local hour"); ax.set_ylabel("% of tracked products whose price moved since 00-02h"); ax.legend(loc="upper left", fontsize=9)
-    ax.set_title(f"{MKT_LABEL[m]}: does anything happen during the day?", loc="left"); save_c(fig, "intraday", m)
+    ax.set_ylim(0, 70); ax.set_xticks(range(0, 24, 2)); ax.set_xlabel("local time (hour of the day)"); ax.set_ylabel("% of products whose price changed\nsince the first check of the day"); ax.legend(loc="upper left", fontsize=9)
+    fig.suptitle(f"{MKT_LABEL[m]}: how many prices changed during the day", fontweight="bold", x=0.01, ha="left")
+    ax.set_title("100 products checked every 2 hours. A low, flat line means nothing happened that day.", loc="left", fontsize=9, fontweight="normal", color=C["text2"]); save_c(fig, "intraday", m)
 
 # 3. early deals vs bestsellers
 idx = fix_d(con.execute("SELECT m, d, stratum s, avg((r<=0.95)::INT) on_sale FROM rel WHERE stratum IN ('early_deal','bestseller') GROUP BY 1,2,3 ORDER BY 1,2").df())
 for m in MKTS:
     fig, ax = plt.subplots(figsize=(10, 5))
-    for s, c, lab in [("early_deal", C["orange"], "products on a deal in early November"), ("bestseller", C["blue"], "bestsellers")]:
+    for s, c, lab in [("early_deal", C["orange"], "products that had a deal in early November"), ("bestseller", C["blue"], "bestsellers (for comparison)")]:
         g = idx[(idx.m == m) & (idx.s == s)]; ax.plot(pd.to_datetime(g.d), g.on_sale * 100, color=c, lw=2.5, label=lab)
-    ax.axvline(pd.Timestamp(BF_DAY), color=C["grey"], lw=1.2, ls="--"); ax.set_ylim(0, 100); ax.set_ylabel("% of products >=5% below own Nov 5-18 median"); ax.legend(loc="upper center", fontsize=9); dates(ax, (1, 8, 15, 22, 29))
-    ax.set_title(f"{MKT_LABEL[m]}: early-November deals, cut, raised, cut again", loc="left"); save_c(fig, "early", m)
+    ax.axvline(pd.Timestamp(BF_DAY), color=C["grey"], lw=1.2, ls="--"); ax.set_ylim(0, 100); ax.set_ylabel("% on sale\n(at least 5% below its usual price)"); ax.legend(loc="upper center", fontsize=9); dates(ax, (1, 8, 15, 22, 29))
+    ax.text(pd.Timestamp(BF_DAY) + pd.Timedelta(hours=6), 95, "Black Friday", fontsize=8, color=C["text2"])
+    fig.suptitle(f"{MKT_LABEL[m]}: early-November deals ended, then came back for Black Friday", fontweight="bold", x=0.01, ha="left")
+    ax.set_title("Usual price = the product's typical price over Nov 5 to 18", loc="left", fontsize=9, fontweight="normal", color=C["text2"]); save_c(fig, "early", m)
 
 # 4. new deals per day
-first = fix_d(con.execute("WITH f AS (SELECT marketplace m, deal_id, min(ts_utc)::DATE d0 FROM deal GROUP BY 1,2) SELECT m, d0 d, count(*) n FROM f GROUP BY 1,2 ORDER BY 1,2").df())
+# Same method as the article (B1): a deal counts on the first UTC day its (deal, product) pair appears on the page.
+con.execute("SET TimeZone='UTC'")
+first = fix_d(con.execute("WITH f AS (SELECT marketplace m, deal_id, asin, min(ts_utc)::DATE d0 FROM deal GROUP BY 1,2,3) SELECT m, d0 d, count(DISTINCT deal_id) n FROM f GROUP BY 1,2 ORDER BY 1,2").df())
+print("== new deals on Dec 1 ==", first[first.d == dt.date(2026, 12, 1)].set_index("m").n.to_dict())
 for m in MKTS:
     g = first[(first.m == m) & (first.d >= BASE_START)]
     fig, ax = plt.subplots(figsize=(10, 5)); ax.bar(pd.to_datetime(g.d), g.n, color=C["blue"], width=0.8); ax.axvline(pd.Timestamp(BF_DAY), color=C["orange"], lw=1.4, ls="--")
-    ax.set_ylabel("deals seen for the first time that day"); dates(ax); ax.set_title(f"{MKT_LABEL[m]}: new deals per day", loc="left"); save_c(fig, "newdeals", m)
+    ax.set_ylabel("deals that appeared that day"); dates(ax)
+    ax.text(pd.Timestamp(BF_DAY) + pd.Timedelta(hours=6), ax.get_ylim()[1] * 0.95, "Black Friday", fontsize=8, color=C["orange"])
+    fig.suptitle(f"{MKT_LABEL[m]}: new deals on Amazon's Deals page, each day", fontweight="bold", x=0.01, ha="left")
+    ax.set_title("Deals we saw on the page for the first time that day. Look at the jump after Cyber Monday.", loc="left", fontsize=9, fontweight="normal", color=C["text2"]); save_c(fig, "newdeals", m)
 print(len(os.listdir(OUT)), "files")

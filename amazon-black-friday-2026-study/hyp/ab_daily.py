@@ -158,53 +158,68 @@ for m, r in T.iterrows():
             f"{r.share_up2:.1%} of panel >=2% above own Nov 5-18 median on Nov 27")
 
 # chart H6: stacked tier distribution per country (ordinal ramp + grey/red)
-tier_tab = bf.assign(t=tiers(bf.real_cut)).groupby(["m", "t"], observed=False).size().unstack().reindex(MKTS)
+def tiers_r(r):
+    # Same boundaries as the outcome donuts (c06), compared on r = price / usual price to avoid float edge effects
+    return pd.Series(np.select([r >= 1.02, r > 0.95, r > 0.90, r > 0.80, r > 0.70, r > 0.50, r <= 0.50],
+                               ["dearer", "same", "5-10%", "10-20%", "20-30%", "30-50%", ">50%"], default=None), index=r.index).where(r.notna())
+tier_tab = bf.assign(t=pd.Categorical(tiers_r(bf.r), categories=["dearer", "same", "5-10%", "10-20%", "20-30%", "30-50%", ">50%"])).groupby(["m", "t"], observed=False).size().unstack().reindex(MKTS)
+print("== H6 tiers (% of products) ==\n", (tier_tab.div(tier_tab.sum(axis=1), axis=0) * 100).round(2).to_string())
 tier_tab = tier_tab.div(tier_tab.sum(axis=1), axis=0) * 100
 tier_tab = tier_tab.loc[tier_tab[["5-10%", "10-20%", "20-30%", "30-50%", ">50%"]].sum(axis=1).sort_values().index]
 colors = {"dearer": C["red"], "same": "#d9d9d9", "5-10%": SEQ[1], "10-20%": SEQ[2], "20-30%": SEQ[3],
           "30-50%": SEQ[4], ">50%": SEQ[6]}
+TIER_LABEL = {"dearer": "more expensive", "same": "no real change", "5-10%": "5-10% cheaper", "10-20%": "10-20% cheaper",
+              "20-30%": "20-30% cheaper", "30-50%": "30-50% cheaper", ">50%": "over 50% cheaper"}
 fig, ax = plt.subplots(figsize=(11, 6))
 left = np.zeros(len(tier_tab))
 for col in ["dearer", "same", "5-10%", "10-20%", "20-30%", "30-50%", ">50%"]:
     v = tier_tab[col].values
-    ax.barh([MKT_LABEL[m] for m in tier_tab.index], v, left=left, color=colors[col], label=col, height=0.7,
+    ax.barh([MKT_LABEL[m] for m in tier_tab.index], v, left=left, color=colors[col], label=TIER_LABEL[col], height=0.7,
             edgecolor="white", linewidth=1.5)
     for i, (l, x) in enumerate(zip(left, v)):
         if x >= 6:
-            ax.text(l + x / 2, i, f"{x:.0f}", ha="center", va="center", fontsize=8,
+            ax.text(l + x / 2, i, f"{int(x + 0.5)}", ha="center", va="center", fontsize=8,
                     color="white" if col in ("30-50%", ">50%", "dearer") else C["text"])
     left += v
-ax.set_xlim(0, 100); ax.set_xlabel("% of panel products"); ax.grid(axis="y", visible=False)
-ax.legend(ncol=7, loc="upper center", bbox_to_anchor=(0.5, -0.1), fontsize=8, title="Real price change on Black Friday vs own Nov 5-18 median")
-fig.suptitle("How big was the Black Friday discount, really?", fontweight="bold", x=0.01, ha="left")
-save(fig, "h06_real_cut_tiers", "'dearer' = >=2% above pre-event median; 'same' = within -2%/+5%. 06:00 UTC Nov 27 snapshot.")
+ax.set_xlim(0, 100); ax.set_xticks([0, 20, 40, 60, 80, 100]); ax.set_xticklabels(["0", "20", "40", "60", "80", "100%"])
+ax.set_xlabel("share of the products we tracked in each store"); ax.grid(axis="y", visible=False)
+ax.legend(ncol=7, loc="upper center", bbox_to_anchor=(0.5, -0.1), fontsize=8, title="Black Friday price compared with the product's usual price")
+fig.suptitle("Black Friday on Amazon: most products got a small cut or none at all", fontweight="bold", x=0.01, ha="left")
+ax.set_title("Each bar is all the products we tracked in one store, split by how their Black Friday price compared with their usual price",
+             loc="left", fontsize=9, fontweight="normal", color=C["text2"])
+save(fig, "h06_real_cut_tiers", "Usual price = the product's typical price over Nov 5 to 18. More expensive = at least 2% above it. No real change = from 5% below to 2% above. Prices read at 06:00 UTC on Nov 27.")
 
 # chart H8: displayed vs real, two bars per country
 tt = T.drop(index=[m for m in MKTS if m in NO_STRIKE or T.loc[m, "n_strike"] < 100 or m == "co.jp"]).sort_values("disp_med")
 fig, ax = plt.subplots(figsize=(10, 6))
 y = np.arange(len(tt)); h = 0.38
-ax.barh(y + h / 2, tt.disp_med * 100, height=h, color=C["orange"], label="Displayed discount (strike-through price)")
-ax.barh(y - h / 2, tt.real_med_strike * 100, height=h, color=C["blue"], label="Real discount vs own Nov 5-18 median")
+ax.barh(y + h / 2, tt.disp_med * 100, height=h, color=C["orange"], label="the badge (discount vs the crossed-out price)")
+ax.barh(y - h / 2, tt.real_med_strike * 100, height=h, color=C["blue"], label="the real saving (vs the product's usual price)")
 for i, (a, b) in enumerate(zip(tt.disp_med, tt.real_med_strike)):
     ax.text(a * 100 + 0.5, i + h / 2, f"{a:.0%}", va="center", fontsize=8)
     ax.text(b * 100 + 0.5, i - h / 2, f"{b:.0%}", va="center", fontsize=8)
-ax.set_yticks(y); ax.set_yticklabels([MKT_LABEL[m] for m in tt.index]); ax.set_xlabel("median discount, %")
+ax.set_yticks(y); ax.set_yticklabels([MKT_LABEL[m] for m in tt.index]); ax.set_xlabel("typical discount on Black Friday")
+ax.xaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: f"{v:.0f}%"))
 ax.grid(axis="y", visible=False); ax.legend(loc="lower right", fontsize=8)
-fig.suptitle("The advertised discount vs the real one (products showing a strike-through price, Nov 27)",
-             fontweight="bold", x=0.01, ha="left")
-save(fig, "h08_displayed_vs_real", "Australia excluded (no strike-through price captured).")
+fig.suptitle("The badge promised about twice the real saving in the UK and Germany", fontweight="bold", x=0.01, ha="left")
+ax.set_title("Products showing a crossed-out price on Black Friday (Nov 27). Orange: what the badge said. Blue: what you really saved.",
+             loc="left", fontsize=9, fontweight="normal", color=C["text2"])
+save(fig, "h08_displayed_vs_real", "Usual price = the product's typical price over Nov 5 to 18. Australia not shown (crossed-out price not captured); Japan has its own section.")
 
 # chart H7: fake strike share
 fig, ax = plt.subplots(figsize=(10, 5.5))
 tt = tt.sort_values("fake_max")
-ax.barh([MKT_LABEL[m] for m in tt.index], tt.fake_max * 100, color=C["red"], height=0.6, label="strike price above ANY price seen Nov 5-18")
-ax.barh([MKT_LABEL[m] for m in tt.index], tt.fake_med * 100, color="none", edgecolor=C["text2"], height=0.6, lw=1, label="strike price above the pre-event median")
+ax.barh([MKT_LABEL[m] for m in tt.index], tt.fake_max * 100, color=C["red"], height=0.6, label="higher than ANY price in the 2 weeks before")
+ax.barh([MKT_LABEL[m] for m in tt.index], tt.fake_med * 100, color="none", edgecolor=C["text2"], height=0.6, lw=1, label="higher than the usual price (outline)")
 for i, v in enumerate(tt.fake_max):
     ax.text(v * 100 + 0.5, i, f"{v:.0%}", va="center", fontsize=8)
-ax.set_xlabel("% of strike-through prices"); ax.grid(axis="y", visible=False); ax.legend(loc="lower right", fontsize=8)
-fig.suptitle("Reference prices the product never sold at on Amazon in the two weeks before",
+ax.set_xlabel("share of crossed-out prices on Black Friday"); ax.grid(axis="y", visible=False); ax.legend(loc="lower right", fontsize=8)
+ax.xaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: f"{v:.0f}%"))
+fig.suptitle("Many crossed-out prices were higher than anything the product cost in the 2 weeks before",
              fontweight="bold", x=0.01, ha="left")
-save(fig, "h07_fake_strike_share", "Crossed-out price on Nov 27 vs every price we recorded for the product Nov 5-18. In an 80-page spot check, 86% of these were manufacturer list prices (RRP). Japan excluded: see the Japan section.")
+ax.set_title("Red: the crossed-out price was higher than every price we saw for that product on Amazon from Nov 5 to 18",
+             loc="left", fontsize=9, fontweight="normal", color=C["text2"])
+save(fig, "h07_fake_strike_share", "Crossed-out prices on Nov 27. In a hand check, 32 of the 37 labelled pages (86%) called it the manufacturer's list price (RRP). Japan has its own section.")
 
 # ---------------------------------------------------------------- H10 pre-event creep
 creep = con.execute(f"""
