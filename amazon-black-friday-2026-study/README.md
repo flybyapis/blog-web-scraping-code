@@ -71,7 +71,7 @@ Each table is provided as Parquet (zstd) and gzipped CSV with identical content.
 - `status` `ok` = priced; `no_price` = page without a buy-box price; `oos` = out of stock; `used_buybox` = only a used offer; `not_listed`, `error`.
 - `price_value` the selling price shown (buy box). `original_price_value` the crossed-out reference price next to it, when shown
   (Amazon's `basisPrice` block: either a manufacturer list price / RRP or Amazon's own "Was"/"Typical price"; the label is **not** captured;
-  a hand check of 80 pages found 86 % RRP). Not captured on amazon.com.au. `discount_percentage` the badge as displayed.
+  in a hand check of 80 pages, 32 of the 37 that showed a label were RRP or List price). Not captured on amazon.com.au. `discount_percentage` the badge as displayed.
 - `is_available`, `is_prime`, `is_amazon_choice`, `is_best_seller` page badges. `buybox_seller_name` / `_id` third-party seller
   shown on the page; **empty when Amazon itself sells**. `buybox_is_amazon_fulfilled`, `buybox_stock_status` as shown.
 - `total_offer_count` other offers count when shown. `rating`, `reviews_count`, `bsr_main` (best-seller rank, main category), `bsr_category`,
@@ -116,6 +116,7 @@ The analysis behind every number in the study. Definitions (baseline windows, "o
 | `hyp/h03_intraday.py` | Midnight drops and intraday price changes |
 | `hyp/h04_deal_lifetime.py` | How long deals stay live |
 | `hyp/extra_charts.py`, `hyp/per_country_charts.py` | Article charts and the per-country chart versions |
+| `hyp/c01_product_path.py` to `hyp/c07_label_donut.py` | Extra article charts: one product's price path (DE, US), the Japan product, share on sale per store per day, early-November deals, Tuesday vs Black Friday vs Cyber Monday, outcome donuts per store, crossed-out price labels |
 | `compile_matrix.py` | Builds `results/matrix.md` and `results/notes.md` from `results/verdicts.jsonl` |
 | `audit.py` | Checks whether any headline claim is driven by API failures, parser changes or listing swaps (`results/audit.md`) |
 | `make_dataset.py` | Builds the public dataset (Parquet + gzipped CSV) from the study tables |
