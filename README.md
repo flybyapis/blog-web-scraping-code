@@ -23,6 +23,7 @@ Each folder in this repo corresponds to a blog post. You'll find ready-to-run sc
 | `css-selector-vs-xpath/` | [CSS Selector vs XPath: The Definitive Cheat Sheet (With Real Benchmarks)](https://flybyapis.com/blog/css-selector-vs-xpath/) | [Amazon Product Data API](https://flybyapis.com/apis/amazon-scraper/) |
 | `export-google-reviews/` | [How to Export Google Reviews to CSV (2 Methods That Actually Work)](https://flybyapis.com/blog/export-google-reviews/) | [Google Maps Scraper API](https://flybyapis.com/apis/google-maps/) |
 | `amazon-spreadsheet/` | [Amazon Spreadsheet: Free Auto-Filling Template + CSV Method](https://flybyapis.com/blog/amazon-spreadsheet/) | [Amazon Product Data API](https://flybyapis.com/apis/amazon-scraper/) |
+| `amazon-black-friday-2026-study/` | [Are Black Friday Deals Real? We Tracked 48,000 Amazon Products in 12 Countries (2026)](https://flybyapis.com/research/are-black-friday-deals-real/) · [dataset on Kaggle](https://www.kaggle.com/datasets/flybyapis/amazon-black-friday-2026-prices) | [Amazon Product Data API](https://flybyapis.com/apis/amazon-scraper/) |
 
 ## Getting Started
 

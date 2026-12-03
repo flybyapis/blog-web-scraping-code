@@ -1,0 +1,53 @@
+{
+  "title": "Amazon Black Friday 2026 Prices, 12 Countries",
+  "id": "flybyapis/amazon-black-friday-2026-prices",
+  "subtitle": "Daily Amazon prices, badges, deals and sellers, Black Friday 2026, 12 stores",
+  "description": "Daily prices of 48,000 Amazon products in 12 countries (US, CA, UK, DE, FR, ES, IT, IE, PL, SE, JP, AU) from Nov 1 to Dec 2, 2026, plus deals-page sweeps every 3 hours, sell-out checks every 2 hours, seller profiles, autocomplete suggestions and ECB exchange rates. 2.1 million product-page observations. Collected with the FlyByAPIs Amazon API as an anonymous visitor. Companion data to the study 'Are Black Friday Deals Real? We Tracked 48,000 Amazon Products in 12 Countries (2026)': https://flybyapis.com/research/are-black-friday-deals-real/ See README.md for the column dictionary, known gaps and a suggested baseline. Version 2 with data through Dec 15 follows mid-December.",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "e-commerce",
+    "retail",
+    "prices",
+    "amazon",
+    "black friday",
+    "time series"
+  ],
+  "resources": [
+    {
+      "path": "prices_daily.parquet",
+      "description": "Product-page observations: daily 06:00 UTC snapshot (J1), 2-hourly intraday (J3), 2-hourly deal re-checks (J4)"
+    },
+    {
+      "path": "panel.parquet",
+      "description": "Tracked products with stratum, hub category, price band, cross-store match group"
+    },
+    {
+      "path": "deals.parquet",
+      "description": "Deals-page sweeps every 3 hours"
+    },
+    {
+      "path": "stock_checks.parquet",
+      "description": "Cart stock probes for tracked deals"
+    },
+    {
+      "path": "sellers.parquet",
+      "description": "Seller profiles of buy-box holders"
+    },
+    {
+      "path": "autocomplete.parquet",
+      "description": "Daily search-box suggestions for 'black friday a..z'"
+    },
+    {
+      "path": "listings_daily.parquet",
+      "description": "Daily crawl of the Black Friday hub category listings"
+    },
+    {
+      "path": "fx_ecb.parquet",
+      "description": "ECB daily reference rates per EUR"
+    }
+  ]
+}
